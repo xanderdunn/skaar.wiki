@@ -78,7 +78,7 @@ At this point, the pattern should be clear: Use the `NativeFunction` with the nu
 
 ### Notes
 - The first parameter in your function must be the base class that your function belongs to.  In all of the above examples, `StaticFunctionTag` represents a function that has no base class.  In the SKSE functions, you can see examples of functions that have a base class of `TESObjectREFR` or `TESSoulGem`.  A function with base type `StaticFunctionTag` will be a `global` function in Papyrus.  It will be called stand-alone: `MyGlobalFunction(param1, param2, ...)`.  A function that has a base class will be a `local` function in Papyrus, meaning it's called like `MyCustomObject.MyLocalFunction(param1, param2, ...)`
-- The above code examples go in a dedicated function with signature `void papyrusObjectReference::RegisterFuncs(VMClassRegistry* registry)` inside your class.  This function is called in your main.m to register the functions when SKSE loads your plugin.  See [[Getting Started]].
+- The above code examples go in a dedicated function with signature `void papyrusObjectReference::RegisterFuncs(VMClassRegistry* registry)` inside your class.  This function is called in your main.m to register the functions when SKSE loads your plugin.  See [[SKSE: Getting Started]].
 - `MyClass` is the name of the class that these functions will be defined inside in Papyrus.
 `MyClassNamespace` is the namespace you defined in C++ that contains the chosen function. Example:
 ```c++
