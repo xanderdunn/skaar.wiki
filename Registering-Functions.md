@@ -1,59 +1,86 @@
 Once you've written a function in SKSE, you'll have to register it if you want to access it from within Papyrus.  Because every function you might want to register will have a different number of parameters, SKSE has several different functions to register functions with various numbers of parameters.  
 
-Function with 1 parameter
+- The first parameter must be a subclass of ?.  Use StaticFunctionTag if it has no base class.
+- Can the return value be anything but void?
+
+Function with 0 parameters
 ```c++
-int my1ParamFunction(float f);
+float myFunction(StaticFunctionTag *base);
 // ... Register function elsewhere in code:
 registry->RegisterFunction(
-		new NativeFunction0<float, int>("my1ParamFunction", "MyClass", MyClassNamespace::my1ParamFunction, registry));
+		new NativeFunction0<StaticFunctionTag, float>("myFunction", "MyClass", MyClassNamespace::myFunction, registry));
 ```
+In Papyrus:
+```lua
+float Function myFunction() global native
+```
+
+***
+
+Function with 1 parameter
+```c++
+void my1ParamFunction(StaticFunctionTag *base, float f);
+registry->RegisterFunction(
+		new NativeFunction1<StaticFunctionTag, void, float>("my1ParamFunction", "MyClass", MyClassNamespace::my1ParamFunction, registry));
+```
+In Papyrus:
+```lua
+Function my1ParamFunction(float f) global native
+```
+
+***
 
 Function with 2 parameters
 ```c++
-void my2ParamFunction(int n, float f);
+void my2ParamFunction(StaticFunctionTag *base, float f, double d);
 registry->RegisterFunction(
-		new NativeFunction1<int, void, float>("my2ParamFunction", "MyClass", MyClassNamespace::my2ParamFunction, registry));
+		new NativeFunction2<StaticFunctionTag, void, float, double>("my2ParamFunction", "MyClass", MyClassNamespace::my2ParamFunction, registry));
 ```
+In Papyrus:
+```lua
+Function my2ParamFunction(float myFloat, double myDouble) global native
+```
+
+***
 
 Function with 3 parameters
 ```c++
-void my3ParamFunction(int n, float f, double d);
+void my3ParamFunction(StaticFunctionTag* base, int n, float f, double d);
 registry->RegisterFunction(
-		new NativeFunction2<int, void, float, double>("my3ParamFunction", "MyClass", MyClassNamespace::my3ParamFunction, registry));
+		new NativeFunction3 <StaticFunctionTag, void, float, double, int>("my3ParamFunction", "MyClass", myClassNamespace::my3ParamFunction, registry));
 ```
+```lua
+Function my3ParamFunction(int n, float myFloat, double myDouble) global native
+```
+
+***
 
 Function with 4 parameters
 ```c++
-void my4ParamFunction(int n1, float f, double d, int n2);
-registry->RegisterFunction(
-		new NativeFunction3 <int, void, float, double, int>("my4ParamFunction", "MyClass", myClassNamespace::my4ParamFunction, registry));
+void my4ParamFunction(StaticFunctionTag *base, float f1, double d, int n, float f2);
+	registry->RegisterFunction(
+		new NativeFunction4 <StaticFunctionTag, void, float, double, int, float>("my4ParamFunction", "MyClass", MyClassNamespace::my4ParamFunction, registry));
 ```
+```lua
+Function my4ParamFunction(float f1, double d, int n, float f2) global native
+```
+
+***
 
 Function with 5 parameters
 ```c++
-void my5ParamFunction(int n1, float f1, double d, int n2, float f2);
-	registry->RegisterFunction(
-		new NativeFunction4 <int, void, float, double, int, float>("my5ParamFunction", "MyClass", MyClassNamespace::my5ParamFunction, registry));
-```
-
-Function with 6 parameters
-```c++
-void my6ParamFunction(int n1, float f1, double d1, int n2, float f2, double d2);
+void my5ParamFunction(StaticFunctionTag *base, float f1, double d1, int n, float f2, double d2);
 registry->RegisterFunction(
-		new NativeFunction5<int, void, float, double, int, float, double>("my6ParamFunction", "MYClass", myClassNamespace::my6ParamFunction, registry));
+		new NativeFunction5<StaticFunctionTag, void, float, double, int, float, double>("my5ParamFunction", "MYClass", myClassNamespace::my5ParamFunction, registry));
 ```
-
+```lua
+Function my5ParamFunction(float f1, double d, int n, float f2, double d2) global native
+```
 
 ### Notes
-- SKSE does not have a function to register a function with 0 parameters.  You could simply give your function a dummy parameter that takes any int and doesn't use it.
-- `NativeFunction6`, `NativeFunction7`, `NativeFunction9`, and `NativeFunction10` do not occur in SKSE's code.  
-- The first parameter is always the first thing inside the `<>` of `NativeFunction`.  Next is always the return type, and after that are all other parameters.
-- The above register functions go in a dedicated function with signature `void papyrusObjectReference::RegisterFuncs(VMClassRegistry* registry)` inside your class.  This function is called in your main.m to register the functions.  See [[Getting Started]]
-- Function with no parameters that returns something
-```c++
-int myFunction();
-// Register it:
-```
+- The first parameter in your function must be the base class that your function belongs to.  In all of the above examples, `StaticFunctionTag` represents a function that has no base class.  In the SKSE functions, you can see examples of function that have a base class of `TESObjectREFR` or `TESSoulGem`.  A function with base type `StaticFunctionTag` will be a `global` function in Papyrus.  It will be called stand-alone: `MyGlobalFunction(param1, param2, ...)`.  A function that has a base class will be a `local` function in Papyrus, meaning it's called like `MyCustomObject.MyLocalFunction(param1, param2, ...)`
+- Make sure that your function's declaration in your .h file matches the definition in your .cpp file.  Otherwise, compilation will fail.
+- The above register functions go in a dedicated function with signature `void papyrusObjectReference::RegisterFuncs(VMClassRegistry* registry)` inside your class.  This function is called in your main.m to register the functions.  See [[Getting Started]].
 - `MyClass` is the name of the class that these functions will be defined inside in Papyrus.
 `MyClassNamespace` is the namespace you defined in C++ that contains the chosen function. Example:
 ```c++
@@ -65,3 +92,4 @@ void myFunction () {
 
 ### To Do
 - It would make sense that NativeFunction6 is used to register a function with 7 parameters, but why is it used to register `CreateEnchantment` in PapyrusWornObject.cpp, a function that has 7 parameters?
+- For some reason having a function with a return type `int` wouldn't compile for me?
