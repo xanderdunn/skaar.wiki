@@ -1,5 +1,8 @@
 This wiki is home to information about the Skaar mods and everything I learned while modding so that others need not waste their time figuring out what I've already figured out.
 
+### Creation Kit
+- [[Creation Kit: Getting Started]]
+
 ### Papyrus
 - [[Papyrus: Getting Started]]
 
