@@ -1,8 +1,5 @@
 Once you've written a function in SKSE, you'll have to register it if you want to access it from within Papyrus.  Because every function you might want to register will have a different number of parameters, SKSE has several different functions to register functions with various numbers of parameters.  
 
-- The first parameter must be a subclass of ?.  Use StaticFunctionTag if it has no base class.
-- Can the return value be anything but void?
-
 Function with 0 parameters
 ```c++
 float myFunction(StaticFunctionTag *base);
