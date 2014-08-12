@@ -3,6 +3,7 @@ This wiki is home to information about the Skaar mods and everything I learned w
 ### SKSE
 - [[Getting Started]]
 - [[Registering Functions]]
+- [[Releasing Your Plugin]]
 
 ### Other
 - [[Troubleshooting]]
