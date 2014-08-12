@@ -42,3 +42,9 @@ Pretty much everyone has the unofficial patches installed, and you might conside
 1. Install [BOSS](http://boss-developers.github.io/)
 1. Run BOSS
 1. Select the unofficial patches' .esp files when you start Creation Kit.
+
+
+### More Help
+This wiki is meant to focus on SKSE plugins and areas of Creation Kit and Papyrus that are poorly documented.  Papyrus basics are pretty well documented, so it's best to read those tutorials to learn more about Papyrus scripting.  As a start, I recommend these resources:
+- [Papyrus for Beginners](http://www.cipscis.com/skyrim/tutorials/beginners.aspx)
+- [Papyrus Language Reference](http://www.creationkit.com/Category:Papyrus) = A list of all functions available in Papyrus
