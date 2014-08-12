@@ -1,0 +1,1 @@
+This wiki is meant to document areas of Skyrim modding that have very little documentation (SKSE and some areas of Papyrus and Creation Kit).  There are many great resources already available for taking first steps in the Creation Kit.  I highly recommend watching all of the [Official Video Tutorials](http://www.creationkit.com/Video_Tutorials).
