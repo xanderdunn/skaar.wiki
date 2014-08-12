@@ -4,7 +4,7 @@
 1. Download the [example project](https://github.com/alexdunn/skaar/releases/tag/plugin1), which is a minimal, yet complete Visual Studio project with everything required to build an example plugin.  
   - This project was created using Visual Studio 2010 on Windows 7.  It should work the same for newer versions of Visual Studio, but someone who has Windows 8 and Visual Studio 2013 can Edit this page with their experiences.
 1. Open the .sln file included in the example project and right click on plugin_example in the left-hand pane -> Build.  You should see at the end that "3 succeeded, 0 failed."  This should build the resulting plugin_example.dll straight into your Skyrim\Data\SKSE\plugins\ folder so that after every build you can immediately start Skyrim to test your changes.
-1. Copy the plugin_example project's plugin_example\scripts\MyPluginScript.psc into your Skyrim\Data\Scripts\Source\ folder.  This file tells Papyrus about the `MyTest()` function that's defined in MyPlugin.cpp.
+1. Copy the plugin_example project's plugin_example\scripts\MyPluginScript.psc into your Skyrim\Data\Scripts\Source\ folder.  This file tells Papyrus about the `MyTest()` function that's defined in MyPlugin.cpp.  Last, you'll need to compile that script so Skyrim can use it at runtime.  See [[Papyrus: Getting Started]].
 
 That's it!  SKSE will now load your plugin the next time you start the SKSE Skyrim Loader and you can now use the `MyTest()` Papyrus function anywhere you want in any Papyrus script.  Also notice that after running Skyrim, you'll see MyPluginScript.log appear in My Games\Skyrim\SKSE\.  Every call to `_Message()` in your plugin will output to this file.
 
