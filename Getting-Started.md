@@ -8,3 +8,5 @@
 1. Copy the plugin_example project's plugin_example\scripts\MyPluginScript.psc into your Skyrim\Data\Scripts\Source\ folder.  This file tells Papyrus about the `MyTest()` function that's defined in MyPlugin.cpp.
 
 That's it!  SKSE will now load your plugin the next time you start the SKSE Skyrim Loader and you can now use the `MyTest()` Papyrus function anywhere you want in any Papyrus script.  Also notice that after running Skyrim, you'll see MyPluginScript.log appear in My Games\Skyrim\SKSE\.  Every call to `_Message()` in your plugin will output to this file.
+
+Look at the SKSE section on the [[Home]] page for tutorials in your next steps with SKSE.
