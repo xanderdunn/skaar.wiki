@@ -1,7 +1,10 @@
-This wiki is home to information about the Skaar mods and everything I learned while modding.
+This wiki is home to information about the Skaar mods and everything I learned while modding so that others need not waste their time figuring out what I've already figured out.
+
+### Papyrus
+- [[Papyrus: Getting Started]]
 
 ### SKSE
-- [[Getting Started]]
+- [[SKSE: Getting Started]]
 - [[Registering Functions]]
 - [[Releasing Your Plugin]]
 
