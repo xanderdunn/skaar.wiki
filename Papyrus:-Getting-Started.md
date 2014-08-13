@@ -26,7 +26,15 @@ You can compile the papyrus script and use it in other papyrus scripts without t
 ##### SKSE Plugin Compatibility
 Many different people are making many different SKSE plugins, and users are going to have various plugins installed at the same time.  To avoid conflicts between SKSE plugins, you need to make sure that all of your functions are defined in unique Papyrus classes.  To start, you should never change any of the vanilla scripts.  These should be changed only by the SKSE team.  
 
-For example, if you want to make a plugin that checks if a `ReferenceAlias` is a quest object (has the quest object box checked in CK) you might think to do add `Bool Function IsQuestObject()` in ReferenceAlias.psc. Instead, you need to make a new script file (Ex. "AlexReferenceAlias.psc") for your plugin and add `Bool Function IsQuestObject(ReferenceAlias toTest)`. Then you never have to worry about conflicting with another mod that has functions that work on ReferenceAlias or future SKSE updates since neither will change your script file.
+For example, if you want to make a plugin that checks if a `ReferenceAlias` is a quest object (has the quest object box checked in CK) you might think to do add to ReferenceAlias.psc:
+```lua
+Bool Function IsQuestObject()
+```
+Instead, you need to make a new script file (Ex. "AlexReferenceAlias.psc") for your plugin and add:
+```lua
+Bool Function IsQuestObject(ReferenceAlias toTest)
+```
+Then you never have to worry about conflicting with another mod that has functions that work on ReferenceAlias or future SKSE updates since neither will change your script file.
 
 ### More Help
 This wiki is meant to focus on SKSE plugins and areas of Creation Kit and Papyrus that are poorly documented.  Papyrus basics are pretty well documented, so it's best to read those tutorials to learn more about Papyrus scripting.  As a start, I recommend these resources:
