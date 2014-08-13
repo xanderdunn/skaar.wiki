@@ -10,6 +10,7 @@ This wiki is home to information about the Skaar mods and everything I learned w
 ### SKSE
 - [[SKSE: Getting Started]]
 - [[Writing Your Plugin]]
+- [[Inventories]]
 - [[Registering Functions]]
 - [[Safety]]
 - [[Releasing Your Plugin]]
