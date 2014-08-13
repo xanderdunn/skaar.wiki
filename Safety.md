@@ -6,4 +6,5 @@ void myFunction(StaticFunctionTag* base, TESObjectREFR* pContainerRef) {
     if (!pContainerRef) {
         return;           // This will silently stop executing the function before it tries to do something to nothing
     }
+}
 ```
