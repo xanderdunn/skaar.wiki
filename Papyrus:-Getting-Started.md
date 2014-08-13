@@ -10,9 +10,13 @@ There are many possible programming environments for Papyrus, including Notepad+
   - By default, the Papyrus compiler won't find .psc files in subfolders.  Put them directly into Skyrim\Data\Scripts\Source.
 
 ##### SKSE Plugins in Papyrus
-Once you have a function in your SKSE plugin, you need to make it available to the Papyrus compiler. In the example project we have the function `MyTest` as a member function of `MyPluginScript`, so we need to make a papyrus script MyPluginScript.psc that begins `Scriptname MyPluginScript`.
+Once you have a function in your SKSE plugin, you need to make it available to the Papyrus compiler. In the example project we have the function `MyTest` as a member function of `MyPluginScript`, so we need to make a papyrus script MyPluginScript.psc that looks like this:
+```lua
+Scriptname MyPluginScript   ; Declare the class you created in your SKSE plugin
 
-Now declare the function you added in your SKSE code: `Float Function MyTest() Global Native`.  Finally, compile the script to create MyPluginScript.pex. 
+Float Function MyTest() Global Native  ; Declare the function you created
+```
+Finally, compile the script to create MyPluginScript.pex. 
 `Native` tells the compiler that it's handled by the executable instead of the script engine. In our case, the executable is our SKSE plugin.  All .dll plugin functions will be `Native`, but they may not be `Global`. 
 
 You can find this example in the plugin_example project: plugin_example\scripts\MyPluginScript.psc.
