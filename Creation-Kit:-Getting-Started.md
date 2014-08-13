@@ -27,5 +27,5 @@ To use content from the DLCs or to
   - In [Archive]:
     - Append onto `SResoruceArchiveList2`: `Dawnguard.bsa, HearthFires.bsa, Dragonborn.bsa`
 
-#### SKSE and the CK ####
+#### SKSE and Creation Kit Installation
 When the Creation Kit is installed, it installs all of the .psc and .pex Papyrus scripts into Skyrim\Data\Scripts.  It will overwrite any existing files, so if you already had SKSE installed then you will need to reinstall it.  
