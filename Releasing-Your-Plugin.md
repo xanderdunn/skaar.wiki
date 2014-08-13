@@ -1,3 +1,5 @@
+**Before you even think about releasing your plugin, make sure you have read [[Safety]] and check your code for correctness and robustness.**
+
 This is the final step where you want to build your plugin project to release your plugin to the world.  You'll want to do a few things before building:
 
 1. Switch the build configuration to Release rather than Debug.
