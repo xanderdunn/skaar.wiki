@@ -26,3 +26,8 @@ To use content from the DLCs or to
     - `bAllowMultipleMasterLoads=1`
   - In [Archive]:
     - Append onto `SResoruceArchiveList2`: `Dawnguard.bsa, HearthFires.bsa, Dragonborn.bsa`
+
+#### SKSE and the CK ####
+When you install the Creation Kit it installs all the scripts as both psc and pex for Skyrim and dlc you have as loose files. If you had installed SKSE before installing the CK many of the SKSE scripts will be overwritten with the vanilla versions and SKSE functions in them will not be available. Either install the CK before SKSE or recopy the SKSE scripts to the Skyrim data folder after installing the CK.
+
+Verifying the Creation Kit in Steam will also replace the SKSE files with their vanilla versions.
