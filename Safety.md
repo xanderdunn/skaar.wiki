@@ -2,7 +2,8 @@ Unlike Papyrus, writing an SKSE plugin allows you to do anything you want.  Your
 
 - Always check that the parameters passed into the function exist:
 ```c++
+void myFunction(StaticFunctionTag* base, TESObjectREFR* pContainerRef) {
     if (!pContainerRef) {
-        return;
+        return;           // This will silently stop executing the function before it tries to do something to nothing
     }
 ```
