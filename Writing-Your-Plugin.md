@@ -6,3 +6,15 @@ Now that you've settled into the development environment and you have a plugin t
 ```c++
 virtual void	Unk_5C(void);
 ```
+
+#### Common SKSE syntax
+- Many classes have a `Create` function defined on them.  This function is used to create a new instance of that class.  Example:
+```c++
+// The EntryData class in GameExtraData.h has a Create() function:
+static EntryData * Create(TESForm * item, UInt32 count);
+
+// To use it in my code:
+#include "skse\GameExtraData.h"
+ExtraContainerChanges::EntryData *newData = ExtraContainerChanges::EntryData::Create(i->first, i->second);
+```
+- Many classes have a `Visit` function defined on them.  This function is used for iterating through every element of that class.
