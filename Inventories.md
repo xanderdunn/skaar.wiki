@@ -8,7 +8,8 @@ TODO: Add code here
 
 "An example where the structure would need to change is if you spawn two Iron Swords, the inventory uses both the same Form entry, and ExtraDataList, but has a count of 2, to alter only one of those two swords you would need to alter the structure to split it into two separate ExtraDataLists" -[PurpleLunchbox](http://forums.bethsoft.com/topic/1505304-wipz-skyrim-script-extender/?p=23734116)
 
-Relevant data structures for working with inventories:
+#### Data Structures
+Class Heirarchy
 ```c++
 TESObjectREFR  // The object reference of the container whose inventory you want to work on
   ->extraData.GetByType(kExtraData_ContainerChanges) //ExtraContainerChanges
