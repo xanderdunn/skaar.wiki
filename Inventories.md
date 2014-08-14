@@ -11,7 +11,7 @@ TODO: Add code here
 Relevant data structures for working with inventories:
 ```c++
 TESObjectREFR  // The object reference of the container whose inventory you want to work on
-  -extraData.GetByType(kExtraData_ContainerChanges)  //ExtraContainerChanges
+  ->extraData.GetByType(kExtraData_ContainerChanges)  //ExtraContainerChanges
     ->data->objList                                  //ExtraContainerInfo
       (*position)                                    //EntryData
         ->countDelta                                 //int
