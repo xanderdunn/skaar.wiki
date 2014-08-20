@@ -14,3 +14,5 @@ This is a list of hang-ups that I've overcome that I'm hoping others can search 
   - You've added a .bsa file to the SkyrimEditor.ini load list, but you didn't unpack the BSA's script source files into Skyrim\Data\Scripts\Source.  See [[Tools]] to extract a BSA.
 - Creation Kit crashes every now and then and you're losing progress.  
   - It's normal for Creation Kit to crash maybe once per hour.  It's simply an unstable tool.  You should go to Creation Kit's preferences and turn on Auto save.  These saves will be put in Skyrim\Data\backups as .bak files.  When Creation Kit crashes, just change the file extension on the most recent one to .esp and it will work fine.
+- The voiceovers you apply to an actor's text are not working.  
+  - You need to apply a Voice to the actor (Female, Male)
