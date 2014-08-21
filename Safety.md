@@ -28,3 +28,4 @@ if (extraData && (extraData->countDelta > 0)) {
 }
 ```
 This code can actually be seen in action in PapyrusObjectReference.cpp
+- **For a truly robust SKSE plugin, you should execute these tests after EVERY variable assignment you make in your code.**
