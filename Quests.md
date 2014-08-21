@@ -30,3 +30,19 @@ It's good practice to activate scripts through the Story Manager rather than att
   - Run on: Event Data -> Victim
 
 Now, if you die in the game you'll see this notification at the top of the screen.
+
+
+##### Dynamically attach a script to an object from any script in-game
+TODO: Flesh this out.
+
+1. Create Quest object.  Fire on Script Event.
+  - Create Quest alias and attach the script to it
+1. Create keyword object
+1. Add Quest Node to Script Event in SM Event Node.  Add your quest to it.  Set condition for Event Data -> GetIsID -> Your Keyword.
+1. In any script that you want to start the quest:\
+```lua
+Keyword.GetKeyword("MyKeyword").SendStoryEvent(None, None, None, 0)
+```
+
+##### Quest Debugging
+- Show the currently active quest in the in-game console: `ShowQuestTargets`
