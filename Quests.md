@@ -1,3 +1,10 @@
+##### Understanding Quest Scripts
+There are three types of Papyrus scripts that you can find within a Quest's menus:
+
+1. Quest Stage Fragments.  These scripts are found in the Papyrus Fragment tab of the Quest Stages.  They are executed when their corresponding quest stage is activated.
+1. Quest Scripts.  (When are these scripts run?)
+1. Quest Alias Scripts.  These scripts are associated with a Reference Alias that has been added to the Quest in its Quest Aliases tab.  These scripts are attached to their `ReferenceAlias`es when the quest is activated.  They do not interfere with any scripts that might be attached to the base object because these scripts are not actually attached to the base object, but rather a `ReferenceAlias` that points to that base object.  Inside a `ReferenceAlias` script you can get the base object with `self.GetReference()`.
+
 ##### Using a Story Manager Event Instead of Attaching a Script to an Object
 It's good practice to activate scripts through the Story Manager rather than attaching scripts to existing items in the game.  This increases mod compatibility.  As an example, here we'll create a Story Manager event with a quest that activates a script whenever the player dies.
 
