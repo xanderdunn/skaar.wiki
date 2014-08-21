@@ -16,3 +16,5 @@ This is a list of hang-ups that I've overcome that I'm hoping others can search 
   - It's normal for Creation Kit to crash maybe once per hour.  It's simply an unstable tool.  You should go to Creation Kit's preferences and turn on Auto save.  These saves will be put in Skyrim\Data\backups as .bak files.  When Creation Kit crashes, just change the file extension on the most recent one to .esp and it will work fine.
 - The voiceovers you apply to an actor's text are not working.  
   - You need to apply a Voice to the actor (Female, Male)
+- Pressing Ok in the Quest editing menu does nothing.  
+  - When you first create a Quest, fill in nothing but the ID, press OK to save it, and then open it again.  Now you'll be able to edit and save any further changes.
