@@ -26,3 +26,13 @@ static EntryData * Create(TESForm * item, UInt32 count);
 ExtraContainerChanges::EntryData *newData = ExtraContainerChanges::EntryData::Create(i->first, i->second);
 ```
 - Many classes have a `Visit` function defined on them.  This function is used for iterating through every element of that class.
+
+#### Messages
+SKSE has various levels of logging.  For a regular message, use `_MESSAGE`.  For a message that should only show up for debugging purposes, use `_DMESSAGE` and use this in `SKSEPlugin_Query` of your main.cpp:
+```c++
+#ifdef _DEBUG
+		gLog.SetLogLevel(IDebugLog::kLevel_DebugMessage);
+#else
+		gLog.SetLogLevel(IDebugLog::kLevel_Message);
+#endif
+```
