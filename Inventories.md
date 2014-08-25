@@ -1,4 +1,4 @@
-Manipulating container contents in SKSE is tricky because of the way container inventories are represented in Skyrim's backend model.  A container has the items defined by its base form (Items added in the Creation Kit), and then it has modifications to that list that are stored in an extra data list.
+Manipulating container contents in SKSE is tricky because of the way container inventories are represented in Skyrim's backend model.  A container has the items defined by its base form (Items added in the Creation Kit), and then it has modifications to that list that are stored in an extra data list.  A negative count on an item indicates that the container has fewer of that item than was originally defined in that container's base form.  Any `Actor`, including the `Player`, can be treated in the exact same way as any chest or other container item.
 
 - Getting container contents is safe because you're not actually modifying what's already there.  
 TODO: Add code here
