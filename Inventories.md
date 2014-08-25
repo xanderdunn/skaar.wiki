@@ -19,3 +19,11 @@ TESObjectREFR  // The object reference of the container whose inventory you want
         -> type                                      //TESForm
 ```
 TODO: Link to a gist to download a class of methods to deal with container contents
+
+#### Working with forms
+- Get the name of a `TESForm` object:
+```
+#include "skse\PapyrusForm.h"
+
+papyrusForm::GetName(myForm)
+```
