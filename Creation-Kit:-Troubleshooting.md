@@ -22,3 +22,4 @@ This is a list of hang-ups that I've overcome that I'm hoping others can search 
   - An all-black image space will cause lights to flicker.  
   - Too many overlapping lights causes flickering.  Remove some lights or make sure they don't overlap.
   - Too many lights in too small of an area.  The bigger the room, the more lights you can have in it.  The game's lighting engine starts to break down when you have too many lights in too small of an area.  A medium sized room can have 31+ lights without any flickering but a smaller room wouldn't work with so many lights.
+- World Space cell limitation: You can have a maximum of 7 or 8 different textures in a given world space's cell.  You can see the cells demarcated by yellow dotted lines in the render window when you have a world space loaded and you press B.
