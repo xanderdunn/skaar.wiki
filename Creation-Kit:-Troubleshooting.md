@@ -19,5 +19,6 @@ This is a list of hang-ups that I've overcome that I'm hoping others can search 
 - Pressing Ok in the Quest editing menu does nothing.  
   - When you first create a Quest, fill in nothing but the ID, press OK to save it, and then open it again.  Now you'll be able to edit and save any further changes.
 - Lights are flickering.  They turn off and on randomly as the player walks around near the light.  Unfortunately, the Near Clip and Never Fades properties are deprecated and do nothing.  These are the only solutions:
+  - An all-black image space will cause lights to flicker.  
   - Too many overlapping lights causes flickering.  Remove some lights or make sure they don't overlap.
   - Too many lights in too small of an area.  The bigger the room, the more lights you can have in it.  The game's lighting engine starts to break down when you have too many lights in too small of an area.  A medium sized room can have 31+ lights without any flickering but a smaller room wouldn't work with so many lights.
