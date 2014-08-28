@@ -2,7 +2,7 @@ This is a list of hang-ups that I've overcome that I'm hoping others can search 
 
 - You've loaded a cell but your render window is completely grey
   - Double click on object in the right-hand of the Cell View window to focus on it
-- Loading a certain .esp causes Creation Kit to crash
+- Loading a certain .esp causes Creation Kit to crash = Loading any of the DLCs causes Creation Kit to crash.
   - You are probably not loading that .esp's corresponding .bsa file.  Look to see if that mod came with a .bsa file.  Make sure it's not only installed in the Skyrim Data folder, but also listed in the SkyrimEditor.ini file like the DLC's .bsa files as shown in [[Papyrus: Getting Started]].
 - You try to duplicate a World Space
   - This will either cause Creation Kit to crash or do nothing.  It's not something it can do.  You'll have to start a new World Space
@@ -18,3 +18,6 @@ This is a list of hang-ups that I've overcome that I'm hoping others can search 
   - You need to apply a Voice to the actor (Female, Male)
 - Pressing Ok in the Quest editing menu does nothing.  
   - When you first create a Quest, fill in nothing but the ID, press OK to save it, and then open it again.  Now you'll be able to edit and save any further changes.
+- Lights are flickering.  They turn off and on randomly as the player walks around near the light.  Unfortunately, the Near Clip and Never Fades properties are deprecated and do nothing.  These are the only solutions:
+  - Too many overlapping lights causes flickering.  Remove some lights or make sure they don't overlap.
+  - Too many lights in too small of an area.  The bigger the room, the more lights you can have in it.  The game's lighting engine starts to break down when you have too many lights in too small of an area.  A medium sized room can have 31+ lights without any flickering but a smaller room wouldn't work with so many lights.
