@@ -1,0 +1,3 @@
+- `xMarker` = Tell an NPC where to stand
+- `xMarkerHeading` = Tell an NPC where to stand and in which direction to look
+- `xMarkerActivator` = Link a bunch of objects such that when the marker is activated, all of its linked objects are activated
