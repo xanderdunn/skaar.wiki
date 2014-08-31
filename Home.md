@@ -5,6 +5,7 @@ This wiki is home to information about the Skaar mods and everything I learned w
 - [[Creation Kit: Troubleshooting]]
 - [[Creation Kit: Best Practices]]
 - [[Quests]]
+- [[Markers]]
 
 ### Papyrus
 - [[Papyrus: Getting Started]]
