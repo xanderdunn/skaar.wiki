@@ -12,3 +12,7 @@ Here is a list of all the various markers you'll see in Creation Kit.
 ![leveled monster marker](https://cloud.githubusercontent.com/assets/1313618/4113703/bb49d7ac-3254-11e4-93c7-ad974caa022c.PNG)
 - Enable Parent = Set an object to match the enabled/disabled setting of another object.  In the below example, the leek object's enable parent is the barrel, so it will be enabled and disabled whenever the barrel is.
 ![enable parent](https://cloud.githubusercontent.com/assets/1313618/4113205/1ae0263e-3247-11e4-92bc-ef3042696c5e.PNG)
+- Critter Spawn Markers = Locations for bugs to spawn
+![critter spawn](https://cloud.githubusercontent.com/assets/1313618/4113752/6b712936-3256-11e4-87a6-acde9173668b.PNG)
+![critter spawn](https://cloud.githubusercontent.com/assets/1313618/4113751/6b70c90a-3256-11e4-9e06-94a70bbae0e0.PNG)
+![critter spawn](https://cloud.githubusercontent.com/assets/1313618/4113750/6b6b93b8-3256-11e4-9a87-b2e146be1af5.PNG)
