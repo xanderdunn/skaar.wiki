@@ -1,0 +1,5 @@
+A big part of making new and exciting things in the Creation Kit is doing things that haven't already been done.  That is, making something that isn't just a rehash of something already elsewhere in the game.  A good way to do that is to utilize capabilities of the Creation Kit that Bethesda didn't make much use of: 
+- More natural environments that don't rely so much on the modular kits
+- Many colored lights, not just constant white or yellow lights throughout a space
+- Use all of the NPC idle actions.  Bethesda uses very few of them.
+- Script static objects to move around with time as if they're floating or controlled by something.
