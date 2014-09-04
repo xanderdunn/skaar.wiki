@@ -9,6 +9,9 @@ This is a list of various tools to help with modding.
 - Creation Kit Keyboard Shortcuts Reference
 ![screen shot 2014-08-07 at 10 17 31 am](https://cloud.githubusercontent.com/assets/1313618/3845828/c7498f82-1e56-11e4-92e8-a1d5a509a0a9.png)
 
+##### Video Tutorials
+- [Video List](http://steamcommunity.com/groups/SkyrimCKPublic/discussions/1/882957625866535917)
+
 ### Data Containers and Persistence
 - [JContainers](https://github.com/SilverIce/JContainers) = SKSE plugin to store data in JSON.  Questions
     - Is the Form deserialization right even if the player changes mod load order and therefore changes the item's global form id?
