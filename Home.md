@@ -22,7 +22,7 @@ This wiki is home to information about the Skaar mods and everything I learned w
 
 ### Other
 - [[Troubleshooting]]
-- [[Tools]]
+- [[Resources]]
 
 ### Notes
 - You can quickly search through this entire Wiki by installing the [Github Wiki Search browser plugin](https://github.com/linyows/github-wiki-search).  [Direct download](https://chrome.google.com/webstore/detail/github-wiki-search/gdifdhnjmjaidbajhapmbcbnoocoeooc) if you have Chrome.  
