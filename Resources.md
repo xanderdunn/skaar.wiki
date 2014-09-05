@@ -6,8 +6,7 @@ This is a list of various tools to help with modding.
 ### Creation Kit
 - [BSAOpt](http://www.nexusmods.com/skyrim/mods/247/) = Extract files from .bsa archives
 - [NetImmerse Override](http://www.nexusmods.com/skyrim/mods/37481/?) = Armor modifications
-- [Default OPALs](##### Object Palettes
-See the [object palette tutorial](http://www.creationkit.com/Object_Palettes) and download the default palettes at the bottom to get some lists of related that you can access through World -> Object Palette Editing
+- [Default OPALs](http://www.creationkit.com/Object_Palettes) and download the default palettes at the bottom to get some lists of related that you can access through World -> Object Palette Editing
 ) (Object Palettes), at the bottom of the page
 - Creation Kit Keyboard Shortcuts Reference
 ![screen shot 2014-08-07 at 10 17 31 am](https://cloud.githubusercontent.com/assets/1313618/3845828/c7498f82-1e56-11e4-92e8-a1d5a509a0a9.png)
