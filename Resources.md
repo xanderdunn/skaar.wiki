@@ -25,3 +25,4 @@ This is a list of various tools to help with modding.
 
 ### SKSE
 - [DienesTools](http://www.nexusmods.com/skyrim/mods/54325/?) = 3 short SKSE helper functions
+- [Inventory Functions](http://www.nexusmods.com/skyrim/mods/53432/?) = Inventory helper functions
