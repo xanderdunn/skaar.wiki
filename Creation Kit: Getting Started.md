@@ -27,9 +27,6 @@ To use content from the DLCs or to
   - In [Archive]:
     - Append onto `SResoruceArchiveList2`: `Dawnguard.bsa, HearthFires.bsa, Dragonborn.bsa`
 
-##### Object Palettes
-See the [object palette tutorial](http://www.creationkit.com/Object_Palettes) and download the default palettes at the bottom to get some lists of related that you can access through World -> Object Palette Editing
-
 ##### SKSE and Creation Kit Installation
 When the Creation Kit is installed, it installs all of the .psc and .pex Papyrus scripts into Skyrim\Data\Scripts.  It will overwrite any existing files, so if you already had SKSE installed then you will need to reinstall it.  
 
