@@ -12,7 +12,7 @@ Debug.Notification("My SKSE function returned " + MyTest())
 ```
 This will return the value of the `MyTest()` function and display it at the top of the screen in Skyrim when your Papyrus script gets activated.
 
-Also notice that after running Skyrim with your SKSE plugin, you'll see MyPluginScript.log appear in My Games\Skyrim\SKSE\.  Every call to `_Message()` in your plugin will output to this file.
+Also notice that after running Skyrim with your SKSE plugin, you'll see MyPluginScript.log appear in My Games\Skyrim\SKSE\.  Every call to `_MESSAGE()` in your plugin will output to this file.
 
 Now it's time for you to start putting in your code.  Go to the `MyTest()` implementation in MyPlugin.cpp.  Currently, you can see the implementation does nothing more than a log output with `_MESSAGE()` and `return 3.3`.  Replace this with what you want to do.
 
