@@ -33,13 +33,11 @@ Now, if you die in the game you'll see this notification at the top of the scree
 
 
 ##### Dynamically attach a script to an object from any script in-game
-TODO: Flesh this out.
-
-1. Create Quest object.  Fire on Script Event.
-  - Create Quest alias and attach the script to it
-1. Create keyword object
-1. Add Quest Node to Script Event in SM Event Node.  Add your quest to it.  Set condition for Event Data -> GetIsID -> Your Keyword.
-1. In any script that you want to start the quest:\
+1. Create a new Quest and set it to fire on Script Event.
+1. Add an alias in the "Quest Aliases" tab for the object that you want to attach the script to when the quest is run.  Add the script to the alias.  
+1. Create a keyword to identify this event.
+1. Add a Quest Node to the Script Event in SM Event Node.  Add your quest to that node.  Set the quest's condition to Event Data -> GetIsID -> MyKeyword.
+1. To start your quest and activate the script associated with it, send the quest event from any script in the game:
 ```lua
 Keyword.GetKeyword("MyKeyword").SendStoryEvent(None, None, None, 0)
 ```
