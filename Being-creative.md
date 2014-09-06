@@ -3,3 +3,4 @@ A big part of making new and exciting things in the Creation Kit is doing things
 - Many colored lights, not just constant white or yellow lights throughout a space
 - Use all of the NPC idle actions.  Bethesda uses very few of them.
 - Script static objects to move around with time as if they're floating or controlled by something.
+- Use lots of FX objects.  Vanilla Skyrim uses FX objects sparingly.  Although it's easy to overuse them, there are a lot of cool uses for them that aren't in the vanilla game.
