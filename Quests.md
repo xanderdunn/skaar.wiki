@@ -44,3 +44,6 @@ Keyword.GetKeyword("MyKeyword").SendStoryEvent(None, None, None, 0)
 
 ##### Quest Debugging
 - Show the currently active quest in the in-game console: `ShowQuestTargets`
+
+##### Q&A
+- Is there any way to know in a script attached to a Quest Alias what object was added to the player when it was activated via a Player Add Item story event?  It is possible to know what `Form` was added, but not what `ObjectReference` was added.  For this reason, you can't fill a Quest Alias with the `ObjectReference` that was added to the player.  To know which `Form` was added, add a script to your `Quest` that responds to `Event OnStoryAddToPlayer`.
