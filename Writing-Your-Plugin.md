@@ -26,6 +26,14 @@ static EntryData * Create(TESForm * item, UInt32 count);
 ExtraContainerChanges::EntryData *newData = ExtraContainerChanges::EntryData::Create(i->first, i->second);
 ```
 - Many classes have a `Visit` function defined on them.  This function is used for iterating through every element of that class.
+- Some functions are defined using `DEFINE_MEMBER_FN`.  These are then called using `CALL_MEMBER_FN`.  For example, to get the level of an `Actor`, it's defined in Actor.h:
+```lua
+DEFINE_MEMBER_FN(GetLevel, UInt16, 0x006A7320);
+```
+So, call it as:
+```lua
+CALL_MEMBER_FN(myActorRef, GetLevel)();
+```
 
 #### Messages
 SKSE has various levels of logging.  For a regular message, use `_MESSAGE`.  For a message that should only show up for debugging purposes, use `_DMESSAGE` and use this in `SKSEPlugin_Query` of your main.cpp:
