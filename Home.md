@@ -11,6 +11,7 @@ This wiki is home to information about the Skaar mods and everything I learned w
 ### Papyrus
 - [[Papyrus: Getting Started]]
 - [[Papyrus: Best Practices]]
+- [[Tracking Objects]]
 
 ### SKSE
 - [[SKSE: Getting Started]]
