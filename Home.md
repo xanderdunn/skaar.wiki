@@ -1,4 +1,4 @@
-This wiki is home to information about the Skaar mods and everything I learned while modding so that others need not waste their time figuring out what I've already figured out.
+This wiki is home to information about the Skaar mods and everything I learned while modding so that others need not waste their time figuring out what I've already figured out.  Most of these topics focus on advanced or obscure areas of modding, including SKSE plugins.
 
 See the sidebar on the right for all the wiki's pages.
 
