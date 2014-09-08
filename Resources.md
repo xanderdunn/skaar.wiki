@@ -12,7 +12,8 @@ This is a list of various tools to help with modding.
 ![screen shot 2014-08-07 at 10 17 31 am](https://cloud.githubusercontent.com/assets/1313618/3845828/c7498f82-1e56-11e4-92e8-a1d5a509a0a9.png)
 
 ##### Tutorials
-- [List of video tutorials](http://steamcommunity.com/groups/SkyrimCKPublic/discussions/1/882957625866535917)
+- [List of video tutorials from Steam](http://steamcommunity.com/groups/SkyrimCKPublic/discussions/1/882957625866535917)
+- [List of video tutorials from Bethesda Forums](http://forums.bethsoft.com/topic/1343653-creation-kit-video-tutorials-merged/) 
 - [Navmesh Tutorials](http://forums.bethsoft.com/topic/1464647-the-navmesh-compendium/#entry22797744)
 
 ### Data Containers and Persistence
