@@ -1,0 +1,15 @@
+A `Form` is a base type.  Every single object that you see in the Object Window is a `Form`, including actors, spells, keywords, etc.  In the game, these `Form`s are instantiated into `ObjectReference`s, which are subclasses of `Form`.  An `ObjectReference` is simply a `Form` that has been loaded into memory.  Because an `ObjectReference` exists only in memory, it is temporary.  A specific `ObjectReference` and all of its details (AI packages, script properties, etc.) are not stored in a save file.  Instead, nothing but the base `Form` of each temporary `ObjectReference` is stored in the save file, and then when the game is loaded, a new `ObjectReference` is created for each mention of each `Form` in the save file.  That new `ObjectReference` will start off with a clean slate, without any of the modifications that may have taken place before the game was saved/loaded.  This is great for memory management.  Nothing sticks in memory too long.  However, it's bad if you need to uniquely identify objects so that you can store information specific to each object and maintain that information between saves.  For this, you'll need to make the `ObjectReference` persistent.  
+
+There are two main ways to make an `ObjectReference` persistent:
+
+1. Create the `ObjectReference` using the [`PlaceAtMe`](http://www.creationkit.com/PlaceAtMe_-_ObjectReference) function and pass in true for its last parameter.  This will return an `ObjectReference` just like any other, but it will be forced to be persistent.  
+1. Fill a `ReferenceAlias` with the `ObjectReference` you want to become persistent.  Think of a `ReferenceAlias` like a blanket.  A `ReferenceAlias` is attached on top of an existing `ObjectReference` and it allows you to add scripts, AI packages, keywords, and other objects onto that `ObjectReference`.  It's like editing the values of an object at runtime.  `ReferenceAlias`es can be cleared, thus disassociating them with their `ObjectReference`.  This removes everything that was added by the `ReferenceAlias` and leaves the original `ObjectReference` untouched.  While an `ObjectReference` is filled in a `ReferenceAlias`, that `ObjectReference is persistent.  `ReferenceAliases` are created by filling Quest Aliases.  Learn how to fill Quest Alises by learning more about the [Story Manager](http://www.creationkit.com/Bethesda_Tutorial_Story_Manager). See also [[Quests]].  A filled `ReferenceAlias` will remain persistent for as long as its `Quest` is running.
+
+A persistent `ObjectReference` will have a unique ID that you can access with `myObjectReference.GetFormID()`.  `GetFormID` is a function of the `Form` script, but when called on an `ObjectReference`, it returns the ID of that `ObjectReference` rather than its base form's ID.  
+
+Once you've made an `ObjectReference` persistent in one of the above two ways, you can rely on it being in memory, having the same unique ID, and maintaining all of its state information until you explicitly destroy it:
+```lua
+ObjectReference myObjectReference    ; Some ObjectRefrence from anywhere
+myObjectReference.Delete()
+myObjectReference = None
+```
