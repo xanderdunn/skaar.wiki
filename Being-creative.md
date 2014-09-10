@@ -6,3 +6,4 @@ A big part of making new and exciting things in the Creation Kit is doing things
 - Use lots of FX objects.  Vanilla Skyrim uses FX objects sparingly.  Although it's easy to overuse them, there are a lot of cool uses for them that aren't in the vanilla game.
 - Use image space modifiers as temporary effects as a result of the player's actions.  For example, in magicSoulTrapFXScript.psc there is a Trapimod property that's applied when the player captures a soul.  
 - Modify sound based on the player's location.  Use sound triggers for certain sounds in certain areas.  
+- Make non-linear dungeons!  All of Skyrim's dungeons are extremely linear.  Make dead-ends.  Allow the player to make choices and have multiple directions to go.  Don't make each path lead to the same location.  
