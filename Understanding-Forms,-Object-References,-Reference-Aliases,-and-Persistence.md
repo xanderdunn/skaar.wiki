@@ -13,3 +13,6 @@ ObjectReference myObjectReference    ; Some ObjectRefrence from anywhere
 myObjectReference.Delete()
 myObjectReference = None
 ```
+
+##### Obscurities
+- When an item is destroyed, such as when a soul gem is removed from the player's inventory as its used up at the enchanting workbench, there will be an `OnItemRemoved` event sent to the `Player`.  Although`ObjectReference akItemReference` is one of the parameters of `OnItemRemoved`, it was always `None` in my tests with destroying soul gems at the enchanting table.  Although it will always pass in the base form that was removed, there are times when it will told me the base form that was removed, it didn't tell me exactly which `ObjectReference` was removed.  This makes it less useful for testing when a persistent object you're tracking is destroyed.  
