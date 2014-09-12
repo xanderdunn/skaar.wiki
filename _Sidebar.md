@@ -11,6 +11,7 @@
 - [[Papyrus: Best Practices]]
 - [[Tracking Objects]]
 - [[Understanding Forms, Object References, Reference Aliases, and Persistence]]
+- [[Common Tasks]]
 
 ### SKSE
 - [[SKSE: Getting Started]]
