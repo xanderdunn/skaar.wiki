@@ -78,6 +78,17 @@ void myFunction () {
 }
 ```
 
+### Returning More than one Value
+Sometimes you need to send back to your Papyrus script more than just one piece of information.  Although it isn't possible to return an array from an SKSE function that's exported to Papyrus, you can actually change the values of an array or FormList that Papyrus passes into your SKSE function.  Then inside the SKSE function you can edit the values of that array or FormList and .  An example in a Papyrus script: 
+```lua
+Form[] myReturnValues = new Form[2]
+mySKSEMethod(param1, param2, myReturnValues)
+; Now use the return values that were set inside the SKSE function:
+Form returnValue1 = myReturnValues[0]
+Form returnValue2 = myReturnValues[1]
+```
+In your SKSE's implementation for `mySKSEMethod`, simply set the values of the `myReturnValues` array that's passed in and those values will be set later in your Papyrus script.
+
 ### Troubleshooting
 - Make sure that your function's declaration in your .h file matches the definition in your .cpp file.  Otherwise, compilation will fail.
 - If you're always getting a return value of None for your function, look in the Papyrus logs for mention of your function.  It might say, "Native static function MyFunction does not match existing signature on linked type MyPluginScript. Function will not be bound."  This indicates that the function declaration you wrote in your Papyrus script does not match how you declared it in your SKSE plugin.  Double check them.
