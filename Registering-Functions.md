@@ -42,9 +42,9 @@ Function my2ParamFunction(float myFloat, double myDouble) global native
 
 Function with 3 parameters
 ```c++
-void my3ParamFunction(StaticFunctionTag* base, int n, float f, double d);
+void my3ParamFunction(StaticFunctionTag* base, UInt32 n, float f, double d);
 registry->RegisterFunction(
-		new NativeFunction3 <StaticFunctionTag, void, float, double, int>("my3ParamFunction", "MyClass", myClassNamespace::my3ParamFunction, registry));
+		new NativeFunction3 <StaticFunctionTag, void, float, double, UInt32>("my3ParamFunction", "MyClass", myClassNamespace::my3ParamFunction, registry));
 ```
 ```lua
 Function my3ParamFunction(int n, float myFloat, double myDouble) global native
@@ -54,9 +54,9 @@ Function my3ParamFunction(int n, float myFloat, double myDouble) global native
 
 Function with 4 parameters
 ```c++
-void my4ParamFunction(StaticFunctionTag *base, float f1, double d, int n, float f2);
+void my4ParamFunction(StaticFunctionTag *base, float f1, double d, UInt32 n, float f2);
 	registry->RegisterFunction(
-		new NativeFunction4 <StaticFunctionTag, void, float, double, int, float>("my4ParamFunction", "MyClass", MyClassNamespace::my4ParamFunction, registry));
+		new NativeFunction4 <StaticFunctionTag, void, float, double, UInt32, float>("my4ParamFunction", "MyClass", MyClassNamespace::my4ParamFunction, registry));
 ```
 ```lua
 Function my4ParamFunction(float f1, double d, int n, float f2) global native
@@ -64,17 +64,7 @@ Function my4ParamFunction(float f1, double d, int n, float f2) global native
 
 ***
 
-Function with 5 parameters
-```c++
-void my5ParamFunction(StaticFunctionTag *base, float f1, double d1, int n, float f2, double d2);
-registry->RegisterFunction(
-		new NativeFunction5<StaticFunctionTag, void, float, double, int, float, double>("my5ParamFunction", "MYClass", myClassNamespace::my5ParamFunction, registry));
-```
-```lua
-Function my5ParamFunction(float f1, double d, int n, float f2, double d2) global native
-```
-
-At this point, the pattern should be clear: Use the `NativeFunction` with the number of parameters that you want your function to have in Papyrus.  Then, inside the `<>`, the first parameter will be your function's base class, the second parameter will be your function's return type, and every parameter after will be the types of your function's parameters.
+At this point, the pattern should be clear: Use the `NativeFunction` with the number of parameters that you want your function to have in Papyrus.  The `NativeFunction` methods provided by SKSE go up to 10 parameters (`NativeFunction10`).  Then, inside the `<>`, the first parameter will be `StaticFunctionTag`, the second parameter will be your function's return type, and every parameter after will be the types of your function's parameters.
 
 ### Notes
 - The first parameter in your function must be the base class that your function belongs to.  In all of the above examples, `StaticFunctionTag` represents a function that has no base class.  In the SKSE functions, you can see examples of functions that have a base class of `TESObjectREFR` or `TESSoulGem`.  A function with base type `StaticFunctionTag` will be a `global` function in Papyrus.  It will be called stand-alone: `MyGlobalFunction(param1, param2, ...)`.  A function that has a base class will be a `local` function in Papyrus, meaning it's called like `MyCustomObject.MyLocalFunction(param1, param2, ...)`
@@ -91,6 +81,3 @@ void myFunction () {
 ### Troubleshooting
 - Make sure that your function's declaration in your .h file matches the definition in your .cpp file.  Otherwise, compilation will fail.
 - If you're always getting a return value of None for your function, look in the Papyrus logs for mention of your function.  It might say, "Native static function MyFunction does not match existing signature on linked type MyPluginScript. Function will not be bound."  This indicates that the function declaration you wrote in your Papyrus script does not match how you declared it in your SKSE plugin.  Double check them.
-
-### To Do
-- For some reason having a function with a return type `int` wouldn't compile for me?  Try using `UInt32` instead of `int`.
