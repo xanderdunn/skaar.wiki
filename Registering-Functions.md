@@ -89,6 +89,22 @@ Form returnValue2 = myReturnValues[1]
 ```
 In your SKSE's implementation for `mySKSEMethod`, simply set the values of the `myReturnValues` array that's passed in and those values will be set later in your Papyrus script.
 
+##### 1. Arrays as parameters to an SKSE function
+In your SKSE plugin, you'll need to declare your function that takes a parameter like the following example that takes a Papyrus Form array:
+```c++
+void myFunction(StaticFunctionTag *base, float myParam1, VMArray<TESForm*> returnValues) {
+  // My implementation
+}
+```
+For this to link properly, you'll need to define an `UnPack` template like the one's SKSE already defines in PapyrusArgs.cpp.  In the case of `TESForm`, the template you can add to your SKSE class will be:
+```c++
+template <> void UnpackValue(VMArray<TESForm*> * dst, VMValue * src) {
+	UnpackArray(dst, src, GetTypeIDFromFormTypeID(TESForm::kTypeID, (*g_skyrimVM)->GetClassRegistry()) | VMValue::kType_Identifier);
+}
+```
+
+##### 2. FormLists as parameters to an SKSE function
+TODO
 ### Troubleshooting
 - Make sure that your function's declaration in your .h file matches the definition in your .cpp file.  Otherwise, compilation will fail.
 - If you're always getting a return value of None for your function, look in the Papyrus logs for mention of your function.  It might say, "Native static function MyFunction does not match existing signature on linked type MyPluginScript. Function will not be bound."  This indicates that the function declaration you wrote in your Papyrus script does not match how you declared it in your SKSE plugin.  Double check them.
