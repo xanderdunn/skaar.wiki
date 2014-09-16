@@ -1,6 +1,5 @@
 ### Creation Kit
 - [[Creation Kit: Getting Started]]
-- [[Creation Kit: Troubleshooting]]
 - [[Creation Kit: Best Practices]]
 - [[Quests]]
 - [[Markers]]
