@@ -1,7 +1,7 @@
 Before releasing a Skryim mod, you should make sure that you do all of these things:
 
 #### Compatibility
-- Never remove items that are in the vanilla game.  Instead, move and/or disable the item that you want out of the way.  This is for compatibility with other mods.  If another mod changes a value on that same item, but your mod deletes that item, then it will cause a crash.  On the other hand, if you mod just disables that item, then any other mod's alterations to that item will simply be invisible.  
+- Never remove items that are in the vanilla game.  Instead, move and/or disable the item that you want out of the way.  This is for compatibility with other mods.  If another mod changes a value on that same item, but your mod deletes that item, then it will cause a crash.  On the other hand, if your mod just disables that item, then any other mod's alterations to that item will simply be invisible.  
 - Clean your mod using TES5Edit
   - Right click on your .esp -> Apply Filter for Cleaning.  Right click on your .esp again and choose "Remove Identical to Master".  Then, right click on your .esp again and choose "Undelete and Disable".  See [Gopher's video](https://www.youtube.com/watch?v=UOQO2S6HDBw).  
 - Check the output of the Papyrus log for any errors.  Fix all of these errors.  Many of these errors are probably just references to scripts or other items that you referenced at one time, then stopped using, and forgot to remove from your plugin.  
