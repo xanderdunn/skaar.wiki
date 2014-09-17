@@ -8,6 +8,7 @@ Disable Creation Kit from warning you every time you load a .esp be setting in S
 
 ##### Unofficial Patches
 Pretty much everyone has the unofficial patches installed, and you might consider using them as dependencies for your mod because they fix a massive number of bugs in the game and you don't want your mod to rely on those bugs.
+
 1. Install [Nexus Mod Manager](http://www.nexusmods.com/skyrim/mods/modmanager/?)
 1. Install patches
   - [Unofficial Skryim Patch](http://www.nexusmods.com/skyrim/mods/19/?)
