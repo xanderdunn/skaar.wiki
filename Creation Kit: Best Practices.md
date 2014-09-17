@@ -10,5 +10,5 @@ Before releasing a Skryim mod, you should make sure that you do all of these thi
 
 #### Mod Uninstallation on Saved Games
 When a player uses your mod, saves the game, and then wants to uninstall the mod and keep playing on that same saved game, there are a number of things to take into consideration.
-- Objects where you removed a script and/or added your own scripts should work fine.  When the game loads without your mod, the scripts you added will be removed and any scripts you removed will be added back. 
-- Any changes you made to persistent objects will remain.  For example, if you set the display name on an `ObjectReference`, that will remain unchanged.  Basically, all of your mod's changes made an runtime will remain while changes made in the Creation Kit will be removed.  
+- Objects where you removed a script and/or added your own scripts should work fine.  When the game loads without your mod, the scripts your mod added will be removed and any scripts your mod removed will be added back. 
+- Any changes you made to persistent objects will remain.  For example, if you set the display name on an `ObjectReference`, that will remain unchanged.  Basically, all of your mod's changes made at runtime will remain, while changes made in the Creation Kit will be undone.  
