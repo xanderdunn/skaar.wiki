@@ -20,7 +20,8 @@ Pretty much everyone has the unofficial patches installed, and you might conside
 1. Select the unofficial patches' .esp files when you start Creation Kit.
 
 ##### Using Content from the DLCs / Modding the DLCs
-To use content from the DLCs or to 
+To use content from the DLCs or to mod the DLCs, you'll need to change some Creation Kit settings to prevent it from crashing when it loads the DLCs' content. 
+
 1. Make sure all the DLCs are installed
   - Steam -> Library -> Right click on Skyrim  -> Properties -> DLCs
 1. Set Bethesda DLCs to load in Creation Kit
