@@ -4,6 +4,7 @@ This is a list of various tools to help with modding.
 - [Clean Save Games](http://www.nexusmods.com/skyrim/mods/56086/?) for testing
 
 ### Creation Kit
+- [Just in Time Lighting](http://www.nexusmods.com/skyrim/mods/10361/?) = Use as many shadow lights as possible by intelligently turning them on and off
 - [BSAOpt](http://www.nexusmods.com/skyrim/mods/247/) = Extract files from .bsa archives
 - [NetImmerse Override](http://www.nexusmods.com/skyrim/mods/37481/?) = Armor modifications
 - [Default OPALs](http://www.creationkit.com/Object_Palettes) and download the default palettes at the bottom to get some lists of related that you can access through World -> Object Palette Editing
