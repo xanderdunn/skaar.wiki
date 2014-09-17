@@ -10,7 +10,7 @@ This is a list of hang-ups that I've overcome that I'm hoping others can search 
 - You're unable to select something in the render window
   - Select the objects in the way and press 1 to make them invisible
 - Creation Kit crashes every time you try to edit or add a script to an object
-  - You've added a .bsa file to the SkyrimEditor.ini load list, but you didn't unpack the BSA's script source files into Skyrim\Data\Scripts\Source.  See [[Tools]] to extract a BSA.
+  - You've added a .bsa file to the SkyrimEditor.ini load list, but you didn't unpack the BSA's script source files into Skyrim\Data\Scripts\Source.  See [[Resources]] to extract a BSA.
 - Creation Kit crashes every now and then and you're losing progress.  
   - It's normal for Creation Kit to crash maybe once per hour.  It's simply an unstable tool.  You should go to Creation Kit's preferences and turn on Auto save.  These saves will be put in Skyrim\Data\backups as .bak files.  When Creation Kit crashes, just change the file extension on the most recent one to .esp and it will work fine.
 - Pressing Ok in the Quest editing menu does nothing.  
@@ -19,6 +19,8 @@ This is a list of hang-ups that I've overcome that I'm hoping others can search 
   - Press F5 to refresh the render view.
 - The objects you see in Creation Kit don't appear in-game.  
   - Make sure "Initially Disabled" in unchecked in the object's properties
+- You see square boxes like □ in some of the text you types into quest dialogue or any other area.  
+  - Skyrim can handle only a very limited set of characters.  It's best to stick to ASCII-only characters and avoid characters such as ellipses (…) or any other non-standard characters.  This often happens when you copy and paste text from another app into the Creation Kit.  The copy/paste uses a non-standard encoding and even normal characters like apostraphes can get mangled.
 
 #### Level Design
 - You hear water splashing sounds everywhere you walk in your World Space
