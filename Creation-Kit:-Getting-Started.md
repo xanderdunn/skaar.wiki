@@ -1,8 +1,10 @@
 This wiki is meant to document areas of Skyrim modding that have very little documentation (SKSE and some areas of Papyrus and Creation Kit).  There are many great resources already available for taking first steps in the Creation Kit.  I highly recommend watching all of the [Official Video Tutorials](http://www.creationkit.com/Video_Tutorials).
 
-Here are a few points that most tutorials don't mention:
-- Disable Creation Kit from nagging you with warnings every time you load a .esp.  In SkyrimEditor.ini:
-  - `bBlockMessageBoxes=1` (Prevent the annoying error messages on Creation Kit file load)
+Below are a few points that most tutorials don't mention. 
+
+##### Disable Creation Kit's Nags
+Disable Creation Kit from warning you every time you load a .esp be setting in SkyrimEditor.ini:
+`bBlockMessageBoxes=1`
 
 ##### Unofficial Patches
 Pretty much everyone has the unofficial patches installed, and you might consider using them as dependencies for your mod because they fix a massive number of bugs in the game and you don't want your mod to rely on those bugs.
