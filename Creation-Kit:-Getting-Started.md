@@ -15,8 +15,8 @@ Pretty much everyone has the unofficial patches installed, and you might conside
   - [Unofficial Dawnguard Patch](http://www.nexusmods.com/skyrim/mods/23491/?)
   - [Unofficial Dragonborn Patch](http://www.nexusmods.com/skyrim/mods/31083/?)
   - [Unofficial Hearthfire Patch](http://www.nexusmods.com/skyrim/mods/25127/?)
-1. Install [BOSS](http://boss-developers.github.io/)
-1. Run BOSS
+1. Install [LOOT](http://loot.github.io) (A replacement for BOSS)
+1. Run LOOT
 1. Select the unofficial patches' .esp files when you start Creation Kit.
 
 ##### Using Content from the DLCs / Modding the DLCs
