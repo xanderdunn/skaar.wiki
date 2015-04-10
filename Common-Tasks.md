@@ -1,5 +1,5 @@
 #### Run Something Once Every Game Start
-For the most part, you can just use the `Actor` event `OnPlayerLoadGame`.  However, this won't work the first time your script is loaded on a save load.  It will See [`OnPlayerLoadGame`](http://www.creationkit.com/OnPlayerLoadGame_-_Actor) for details on running code on the first load of your mod as well.
+For the most part, you can just use the `Actor` event `OnPlayerLoadGame`.  However, this won't work the first time your script is loaded on a save load.  See [`OnPlayerLoadGame`](http://www.creationkit.com/OnPlayerLoadGame_-_Actor) for details on running code on the first load of your mod as well.
 
 #### Understanding Strings
 In Papyrus, strings are used for many things, such as naming objects with `SetDisplayName("myName")` or identifying keywords with `Game.GetKeyword("myKeyword")`.  However, there are some peculiarities that you need to understand if you want to use strings properly.  Papyrus strings are stored in a case-insensitive cache.  So, if I create a string in Papyrus like this: 
