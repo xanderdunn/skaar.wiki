@@ -1,4 +1,4 @@
-####What can SKSE Do?  Capabilities and Limitations
+#### What can SKSE Do?  Capabilities and Limitations
 SKSE is a reverse engineering of the Skyrim binary.  Bethesda doesn't make the source code of Skyrim available to us (obviously), so to be able to tinker with the innards of the game we have to deconstruct the binary that is given to us.  Papyrus scripts call into those same binary functions.  Every function in Papyrus corresponds to a C++ function in Skyrim's binary.  The same is also true of calls that are made in Skyrim's in-game console.  SKSE is essentially a C++ library of decoded Skyrim functions.  SKSE makes these functions available to modders so that they have greater power.   However, only a limited subset of Skyrim's binary functions have been decoded by the SKSE team, so only those functions that have been reverse engineered will be available.  You can see which functions have been successfully decoded in skse\GameReferences.cpp.  For example, in the in-game console you can kill an NPC with the command `kill`.  That function also exists [in Papyrus](http://www.creationkit.com/Kill_-_Actor): 
 ```lua
 Function Kill(Actor akKiller = None) native
