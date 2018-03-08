@@ -136,7 +136,6 @@
     - [ ] [Temple of Kruziik](https://www.nexusmods.com/skyrim/mods/68605/)
     - [ ] [Wheeze's Dungeon Pack 1](https://www.nexusmods.com/skyrim/mods/13128/)
     - [ ] [Heimfeigr](https://www.nexusmods.com/skyrim/mods/42616)
-    - [ ] [Haafinheim](https://www.nexusmods.com/skyrim/mods/63559)
     - [ ] [ThirteenOranges Mods](http://steamcommunity.com/sharedfiles/filedetails/?id=122036928)
     - [ ] [SWIFT - Wayshrines](https://www.nexusmods.com/skyrim/mods/64201/) = Lore friendly teleportation with a quest
     - [ ] [The Paarthurnax Dilemma](https://www.nexusmods.com/skyrim/mods/18465/) = Change the Blades main quest
