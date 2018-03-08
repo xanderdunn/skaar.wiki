@@ -145,11 +145,10 @@
     - [ ] [Dreamborne](https://www.nexusmods.com/skyrim/mods/79826/)
     - [ ] [Legacy of Dragonborn](https://www.nexusmods.com/skyrim/mods/52248/?)
     - [ ] [Undeath](https://www.nexusmods.com/skyrim/mods/40607/?)
-##### Mods to Consider
-  - [Flawless Widescreen](https://www.flawlesswidescreen.org/) = Try if you have any problems with Skyrim across all your screens
 
-##### Performance
-  - Follow [this](http://www.nexusmods.com/skyrim/articles/801/?) guide
+#### Resources
+  - [Flawless Widescreen](https://www.flawlesswidescreen.org/) = Try if you have any problems with Skyrim across all your screens
+  - [Stability considerations](http://www.nexusmods.com/skyrim/articles/801/?)
 
 ##### Rejected/Not Needed
 - [Lush Trees and Grass](http://www.nexusmods.com/skyrim/mods/3288/?)
