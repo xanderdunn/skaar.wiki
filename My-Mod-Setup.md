@@ -40,11 +40,12 @@
        DefaultHeapInitialAllocMB= <default heap initial allocation size in megabytes, vanilla size is 512>, maybe use 768
        ScrapHeapSizeMB= <scrap heap size in megabytes, vanilla size is 256>, maybe use 256
        ```
-   - [ ] Skyrim Preferences
+   - [ ] skyrimprefs.ini
      ```
      [GamePlay]
      bShowFloatingQuestMarkers=0
      bShowQuestMarkers=0
+     bShowCompass=0
      ```
    - [ ] [TES5Edit on Bethesda's DLCs](https://www.youtube.com/watch?v=fw3g_N1jcZQ)
    - [ ] [ENBoost](https://www.nexusmods.com/skyrim/mods/73618/) = Better use of game memory
@@ -133,9 +134,6 @@
     - [ ] [True Storms](https://www.nexusmods.com/skyrimspecialedition/mods/2472/)
     - [ ] [2X Clothing Remix](https://www.nexusmods.com/skyrim/mods/5603/?)
     - [ ] Run LOOT and Test
-1. Gameplay Settings
-    - [ ] Disable compass
-    - [ ] Disable cross hairs
 
 #### Resources
   - [Flawless Widescreen](https://www.flawlesswidescreen.org/) = Try if you have any problems with Skyrim across all your screens
