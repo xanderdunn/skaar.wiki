@@ -67,6 +67,7 @@
    - [ ] [No More Glowing Edges](http://www.nexusmods.com/skyrim/mods/34981/?)
    - [ ] [Magical College of Winterhold](https://www.nexusmods.com/skyrim/mods/83280?tab=description)
    - [ ] [Immersive Citizens Overhaul](https://www.nexusmods.com/skyrim/mods/65013/)
+   - [ ] [Expanded Towns and Cities](https://www.nexusmods.com/skyrim/mods/13608/?)
    - [ ] Run LOOT and Test
 1. UI
    - [ ] [SkyUI](http://www.nexusmods.com/skyrim/mods/3863/?)
@@ -143,6 +144,8 @@
     - [ ] [The Paarthurnax Dilemma](https://www.nexusmods.com/skyrim/mods/18465/) = Change the Blades main quest
     - [ ] [Dragon Carved Set](https://www.nexusmods.com/skyrim/mods/66130/)
     - [ ] [Dreamborne](https://www.nexusmods.com/skyrim/mods/79826/)
+    - [ ] [Legacy of Dragonborn](https://www.nexusmods.com/skyrim/mods/52248/?)
+    - [ ] [Undeath](https://www.nexusmods.com/skyrim/mods/40607/?)
 ##### Mods to Consider
   - [Flawless Widescreen](https://www.flawlesswidescreen.org/) = Try if you have any problems with Skyrim across all your screens
 
