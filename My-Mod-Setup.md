@@ -146,9 +146,6 @@
 ##### Mods to Consider
   - [Flawless Widescreen](https://www.flawlesswidescreen.org/) = Try if you have any problems with Skyrim across all your screens
   - [People are Strangers](http://www.nexusmods.com/skyrim/mods/56744/?)
-  - [2X Clothing Re-Mix](http://www.nexusmods.com/skyrim/mods/5603/?) Do I not already have a clothing texture mod?
-  - Immersive Citizens = NPCs have intelligent lives and react as expected to combat
-  - Immersive Music
 
 ##### Performance
   - [ ] Create a Based Patch
