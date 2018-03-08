@@ -25,4 +25,5 @@
 - [[Resources]]
 
 ### Skaar Mod
+- [[My Mod Setup]]
 - [[Skaar Compatibility]]
