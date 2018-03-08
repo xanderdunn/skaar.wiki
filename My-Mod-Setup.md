@@ -42,6 +42,7 @@
        ```
    - [ ] [TES5Edit on Bethesda's DLCs](https://www.youtube.com/watch?v=fw3g_N1jcZQ)
    - [ ] [ENBoost](https://www.nexusmods.com/skyrim/mods/73618/) = Better use of game memory
+   - [ ] [Java JRE](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
 1. Install Bug Fixes and Realism Fixes
    - [ ] [Unofficial Skryim Legendary Patch](https://www.nexusmods.com/skyrim/mods/71214)
    - [ ] [Unofficial High Resolution Patch](http://www.nexusmods.com/skyrim/mods/31255/?)
