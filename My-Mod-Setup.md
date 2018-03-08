@@ -65,6 +65,8 @@
    - [ ] [Training Dummies Provide XP](http://www.nexusmods.com/skyrim/mods/26491/?)
    - [ ] [Run for your lives](http://www.nexusmods.com/skyrim/mods/23906/?)
    - [ ] [No More Glowing Edges](http://www.nexusmods.com/skyrim/mods/34981/?)
+   - [ ] [Magical College of Winterhold](https://www.nexusmods.com/skyrim/mods/83280?tab=description)
+   - [ ] [Immersive Citizens Overhaul](https://www.nexusmods.com/skyrim/mods/65013/)
    - [ ] Run LOOT and Test
 1. UI
    - [ ] [SkyUI](http://www.nexusmods.com/skyrim/mods/3863/?)
@@ -121,6 +123,7 @@
     - [ ] [Visible Windows](http://www.nexusmods.com/skyrim/mods/6971/?) = Smoother, more realistic looking windows
     - [ ] [Real Clouds](http://www.nexusmods.com/skyrim/mods/39450/?).  Be very cautious.  There isn't 
     - [ ] [True Storms](https://www.nexusmods.com/skyrimspecialedition/mods/2472/)
+    - [ ] [2X Clothing Remix](https://www.nexusmods.com/skyrim/mods/5603/?)
     - [ ] Run LOOT and Test
 1. Gameplay Settings
     - [ ] Disable fast travel (Requiem does this)
