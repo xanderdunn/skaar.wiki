@@ -135,8 +135,6 @@
     - [ ] [Orvar's Tomb](https://www.nexusmods.com/skyrim/mods/57221)
     - [ ] [Haafinheim](https://www.nexusmods.com/skyrim/mods/63559)
     - [ ] [ThirteenOranges Mods](http://steamcommunity.com/sharedfiles/filedetails/?id=122036928)
-    - [ ] [Wheels of Lull](https://www.nexusmods.com/skyrim/mods/58672/?)
-    - [ ] [The Lost Wonders of Mzark](https://www.nexusmods.com/skyrim/mods/36317/?)
     - [ ] [SWIFT - Wayshrines](https://www.nexusmods.com/skyrim/mods/64201/) = Lore friendly teleportation with a quest
     - [ ] [The Paarthurnax Dilemma](https://www.nexusmods.com/skyrim/mods/18465/) = Change the Blades main quest
     - [ ] [Dragon Carved Set](https://www.nexusmods.com/skyrim/mods/66130/)
