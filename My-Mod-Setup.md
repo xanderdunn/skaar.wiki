@@ -24,6 +24,7 @@
    - [ ] NVIDIA Inspector
      - Are there are settings for power saving?  Disable it.
      - Are there any settings for the boost?  Disable it.
+     - [ ] Cap FPS at 60, this is necessary to prevent game bugs when FPS goes higher than this
    - [ ] Test
 1. Install Early Requirements
    - [ ] [SKSE](http://skse.silverlock.org/)
@@ -39,6 +40,12 @@
        DefaultHeapInitialAllocMB= <default heap initial allocation size in megabytes, vanilla size is 512>, maybe use 768
        ScrapHeapSizeMB= <scrap heap size in megabytes, vanilla size is 256>, maybe use 256
        ```
+   - [ ] Skyrim Preferences
+     ```
+     [GamePlay]
+     bShowFloatingQuestMarkers=0
+     bShowQuestMarkers=0
+     ```
    - [ ] [TES5Edit on Bethesda's DLCs](https://www.youtube.com/watch?v=fw3g_N1jcZQ)
    - [ ] [ENBoost](https://www.nexusmods.com/skyrim/mods/73618/) = Better use of game memory
    - [ ] [Java JRE](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
@@ -127,11 +134,8 @@
     - [ ] [2X Clothing Remix](https://www.nexusmods.com/skyrim/mods/5603/?)
     - [ ] Run LOOT and Test
 1. Gameplay Settings
-    - [ ] Disable fast travel (Requiem does this)
     - [ ] Disable compass
     - [ ] Disable cross hairs
-    - [ ] Disable map markers
-    - [ ] NVIDIA Inspector: Limit the FPS to 60
 
 #### Resources
   - [Flawless Widescreen](https://www.flawlesswidescreen.org/) = Try if you have any problems with Skyrim across all your screens
