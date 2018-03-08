@@ -139,7 +139,7 @@
   - [Flawless Widescreen](https://www.flawlesswidescreen.org/) = Try if you have any problems with Skyrim across all your screens
   - [Stability considerations](http://www.nexusmods.com/skyrim/articles/801/?)
 
-##### Rejected/Not Needed
+#### Rejected/Not Needed
 - [Lush Trees and Grass](http://www.nexusmods.com/skyrim/mods/3288/?)
 - Don’t use STEP because it is simply too large and therefore too bloated.
 - Helix does not work with more recent versions of ENB because the fake video card option was removed.
@@ -149,7 +149,7 @@
 - Follow the tips in this [Performance Guide](http://www.nexusmods.com/skyrim/mods/50244/?)
 - Falskaar is boring
 
-##### Test Procedure
+#### Test Procedure
 1. What To Do
    - Take a screenshot immediately after each load and record the initial FPS
    - Look at the game map
