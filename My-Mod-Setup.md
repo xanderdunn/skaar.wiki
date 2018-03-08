@@ -145,11 +145,10 @@
     - [ ] [Dreamborne](https://www.nexusmods.com/skyrim/mods/79826/)
 ##### Mods to Consider
   - [Flawless Widescreen](https://www.flawlesswidescreen.org/) = Try if you have any problems with Skyrim across all your screens
-  - [People are Strangers](http://www.nexusmods.com/skyrim/mods/56744/?)
 
 ##### Performance
-  - [ ] Create a Based Patch
   - Follow [this](http://www.nexusmods.com/skyrim/articles/801/?) guide
+
 ##### Rejected/Not Needed
 - [Lush Trees and Grass](http://www.nexusmods.com/skyrim/mods/3288/?)
 - Don’t use STEP because it is simply too large and therefore too bloated.
@@ -158,6 +157,8 @@
 - [Mods made obsolete by the Unofficial Patches](http://afkmods.iguanadons.net/index.php?/topic/3636-mods-made-obsolete-by-unofficial-patches/)
 - Mod Organizer = Not compatible with Creation Kit
 - Follow the tips in this [Performance Guide](http://www.nexusmods.com/skyrim/mods/50244/?)
+- Falskaar is boring
+
 ##### Test Procedure
 1. What To Do
    - Take a screenshot immediately after each load and record the initial FPS
