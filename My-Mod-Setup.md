@@ -117,6 +117,8 @@
     - [Temple of Kruziik](https://www.nexusmods.com/skyrim/mods/68605/)
     - [Wheeze's Dungeon Pack 1](https://www.nexusmods.com/skyrim/mods/13128/)
     - [Heimfeigr](https://www.nexusmods.com/skyrim/mods/42616)
+    - [Orvar's Tomb](https://www.nexusmods.com/skyrim/mods/57221)
+    - [Haafinheim](https://www.nexusmods.com/skyrim/mods/63559)
 ##### Mods to Consider
 - [Real Clouds](http://www.nexusmods.com/skyrim/mods/39450/?).  Be very cautious.  There isn't 
   - The Paarthurnax Dilemma = Change the Blades main quest
