@@ -24,10 +24,22 @@
      - Are there are settings for power saving?  Disable it.
      - Are there any settings for the boost?  Disable it.
    - [ ] Test
-1. Install Mod Requirements
+1. Install Early Requirements
    - [ ] [SKSE](http://skse.silverlock.org/)
      - [ ] Add Data\SKSE\skse.ini to enable memory improvements: 
+       ```
+       [Display]
+       iTintTextureResolution=2048
+
+       [General]
+       ClearInvalidRegistrations=1
+
+       [Memory]
+       DefaultHeapInitialAllocMB= <default heap initial allocation size in megabytes, vanilla size is 512>, maybe use 768
+       ScrapHeapSizeMB= <scrap heap size in megabytes, vanilla size is 256>, maybe use 256
+       ```
    - [ ] [LOOT](http://loot.github.io/) = Included in Mod Organizer
+   - [ ] [ENBoost](https://www.nexusmods.com/skyrim/mods/73618/) = Better use of game memory
 1. Install Bug Fixes and Realism Fixes
    - [ ] [Unofficial Skryim Legendary Patch](https://www.nexusmods.com/skyrim/mods/71214)
    - [ ] [Unofficial High Resolution Patch](http://www.nexusmods.com/skyrim/mods/31255/?)
@@ -105,6 +117,8 @@
     - [ ] [Warpaint and Dirt](http://www.nexusmods.com/skyrim/mods/29977/?) = Greatly improved face warpaint
     - [ ] [Immersive Soul Gems](http://www.nexusmods.com/skyrim/mods/48785/?) = Beautiful soul gem textures
     - [ ] [Visible Windows](http://www.nexusmods.com/skyrim/mods/6971/?) = Smoother, more realistic looking windows
+    - [ ] [Real Clouds](http://www.nexusmods.com/skyrim/mods/39450/?).  Be very cautious.  There isn't 
+    - [ ] [True Storms](https://www.nexusmods.com/skyrimspecialedition/mods/2472/)
     - [ ] Run LOOT and Test
 1. Gameplay Settings
     - [ ] Disable fast travel (Requiem does this)
@@ -113,35 +127,28 @@
     - [ ] Disable map markers
     - [ ] NVIDIA Inspector: Limit the FPS to 60
 1. Content
-    - [Quests](http://www.tesgeneral.com/#!quests-and-lands/cv6f)
-    - [Temple of Kruziik](https://www.nexusmods.com/skyrim/mods/68605/)
-    - [Wheeze's Dungeon Pack 1](https://www.nexusmods.com/skyrim/mods/13128/)
-    - [Heimfeigr](https://www.nexusmods.com/skyrim/mods/42616)
-    - [Orvar's Tomb](https://www.nexusmods.com/skyrim/mods/57221)
-    - [Haafinheim](https://www.nexusmods.com/skyrim/mods/63559)
-    - [ThirteenOranges Mods](http://steamcommunity.com/sharedfiles/filedetails/?id=122036928)
-    - [Wheels of Lull](https://www.nexusmods.com/skyrim/mods/58672/?)
-    - [The Lost Wonders of Mzark](https://www.nexusmods.com/skyrim/mods/36317/?)
+    - [ ] [Quests](http://www.tesgeneral.com/#!quests-and-lands/cv6f)
+    - [ ] [Temple of Kruziik](https://www.nexusmods.com/skyrim/mods/68605/)
+    - [ ] [Wheeze's Dungeon Pack 1](https://www.nexusmods.com/skyrim/mods/13128/)
+    - [ ] [Heimfeigr](https://www.nexusmods.com/skyrim/mods/42616)
+    - [ ] [Orvar's Tomb](https://www.nexusmods.com/skyrim/mods/57221)
+    - [ ] [Haafinheim](https://www.nexusmods.com/skyrim/mods/63559)
+    - [ ] [ThirteenOranges Mods](http://steamcommunity.com/sharedfiles/filedetails/?id=122036928)
+    - [ ] [Wheels of Lull](https://www.nexusmods.com/skyrim/mods/58672/?)
+    - [ ] [The Lost Wonders of Mzark](https://www.nexusmods.com/skyrim/mods/36317/?)
+    - [ ] [SWIFT - Wayshrines](https://www.nexusmods.com/skyrim/mods/64201/) = Lore friendly teleportation with a quest
+    - [ ] [The Paarthurnax Dilemma](https://www.nexusmods.com/skyrim/mods/18465/) = Change the Blades main quest
+    - [ ] [Dragon Carved Set](https://www.nexusmods.com/skyrim/mods/66130/)
 ##### Mods to Consider
-- [Real Clouds](http://www.nexusmods.com/skyrim/mods/39450/?).  Be very cautious.  There isn't 
-  - The Paarthurnax Dilemma = Change the Blades main quest
-- [ShowRaceMenu Precache Killer](http://www.nexusmods.com/skyrim/mods/33526/?) = Use if any of your mods add extra hair or eyelashes to the game
--  Shadow Striping Fix = Unnecessary if you have an ENB that fixes this.  Unnecessary with Realistic Lighting Overhaul.  
-- [Flawless Widescreen](http://www.flawlesswidescreen.org/node/65) Try this if you're having trouble with the 3D fixes
-- [People are Strangers](http://www.nexusmods.com/skyrim/mods/56744/?)
-- [2X Clothing Re-Mix](http://www.nexusmods.com/skyrim/mods/5603/?) Do I not already have a clothing texture mod?
-- Immersive Citizens = NPCs have intelligent lives and react as expected to combat
-- SWIFT - Wayshrines = Lore friendly teleportation with a quest
-- Immersive Music
-- True Storms
-- Dragon Carved Set
+  - [Flawless Widescreen](https://www.flawlesswidescreen.org/) = Try if you have any problems with Skyrim across all your screens
+  - [People are Strangers](http://www.nexusmods.com/skyrim/mods/56744/?)
+  - [2X Clothing Re-Mix](http://www.nexusmods.com/skyrim/mods/5603/?) Do I not already have a clothing texture mod?
+  - Immersive Citizens = NPCs have intelligent lives and react as expected to combat
+  - Immersive Music
+
 ##### Performance
-- [ENBoost](http://www.nexusmods.com/skyrim/mods/38649/?)
-- [SSME Memory Patch](http://www.nexusmods.com/skyrim/mods/50305/?#) or just use SKSE for it if it's working
-  - Or, use SKSE's instructions from their whatsnew: [Memory]
-    DefaultHeapInitialAllocMB= <default heap initial allocation size in megabytes, vanilla size is 512>
-    ScrapHeapSizeMB= <scrap heap size in megabytes, vanilla size is 256>.  Then check <My Documents>\My Games\Skyrim\SKSE\skse_steam_loader.log to see if you have configured the pool sizes correctly. 
-- Follow [this](http://www.nexusmods.com/skyrim/articles/801/?) guide
+  - [ ] Created a Based Patch
+  - Follow [this](http://www.nexusmods.com/skyrim/articles/801/?) guide
 ##### Rejected/Not Needed
 - [Lush Trees and Grass](http://www.nexusmods.com/skyrim/mods/3288/?)
 - Don’t use STEP because it is simply too large and therefore too bloated.
@@ -162,16 +169,3 @@
    - FPS doesn't go below 40
    - Look at GPU load, CPU load, and FPS together.  Is the CPU or GPU under greater stress?
 
-#### SKSE.ini settings
-
-```
-[Display]
-iTintTextureResolution=2048
-
-[General]
-ClearInvalidRegistrations=1
-
-[Memory]
-DefaultHeapInitialAllocMB=768
-ScrapHeapSizeMB=256
-```
