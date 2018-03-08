@@ -14,7 +14,6 @@
    - [ ] Install [TES5Edit](https://www.nexusmods.com/skyrim/mods/25859)
    - [ ] Install [WryeBash](https://www.nexusmods.com/skyrim/mods/1840/)
    - [ ] Install [Nexus Mod Manager](http://www.nexusmods.com/skyrim/mods/modmanager/?) and select all the DLCs
-   - [ ] Install [SKSE](http://skse.silverlock.org/)
    - [ ] [LOOT](http://loot.github.io/) = Included in Mod Organizer
    - [ ] Test
 1. NVIDIA Settings
