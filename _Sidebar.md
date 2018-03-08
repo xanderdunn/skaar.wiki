@@ -4,6 +4,7 @@
 - [[Quests]]
 - [[Markers]]
 - [[Being creative]]
+- [[Questions]]
 
 ### Papyrus
 - [[Papyrus: Getting Started]]
