@@ -164,8 +164,6 @@
 ##### Test Procedure
 1. What To Do
    - Take a screenshot immediately after each load and record the initial FPS
-   - Use FRAPS to log FPS to file
-   - Use a Windows tool to log CPU and GPU loads
    - Look at the game map
    - Cast some fireball spells
 2. What to look for
