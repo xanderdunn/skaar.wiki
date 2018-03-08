@@ -146,7 +146,7 @@
   - Immersive Music
 
 ##### Performance
-  - [ ] Created a Based Patch
+  - [ ] Create a Based Patch
   - Follow [this](http://www.nexusmods.com/skyrim/articles/801/?) guide
 ##### Rejected/Not Needed
 - [Lush Trees and Grass](http://www.nexusmods.com/skyrim/mods/3288/?)
