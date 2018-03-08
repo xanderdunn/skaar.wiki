@@ -133,7 +133,6 @@
     - [ ] Disable map markers
     - [ ] NVIDIA Inspector: Limit the FPS to 60
 1. Content
-    - [ ] [Quests](http://www.tesgeneral.com/#!quests-and-lands/cv6f)
     - [ ] [Temple of Kruziik](https://www.nexusmods.com/skyrim/mods/68605/)
     - [ ] [Wheeze's Dungeon Pack 1](https://www.nexusmods.com/skyrim/mods/13128/)
     - [ ] [Heimfeigr](https://www.nexusmods.com/skyrim/mods/42616)
