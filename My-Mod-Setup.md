@@ -139,6 +139,7 @@
     - [ ] [SWIFT - Wayshrines](https://www.nexusmods.com/skyrim/mods/64201/) = Lore friendly teleportation with a quest
     - [ ] [The Paarthurnax Dilemma](https://www.nexusmods.com/skyrim/mods/18465/) = Change the Blades main quest
     - [ ] [Dragon Carved Set](https://www.nexusmods.com/skyrim/mods/66130/)
+    - [ ] [Dreamborne](https://www.nexusmods.com/skyrim/mods/79826/)
 ##### Mods to Consider
   - [Flawless Widescreen](https://www.flawlesswidescreen.org/) = Try if you have any problems with Skyrim across all your screens
   - [People are Strangers](http://www.nexusmods.com/skyrim/mods/56744/?)
