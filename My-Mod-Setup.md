@@ -14,6 +14,8 @@
    - [ ] Install [TES5Edit](https://www.nexusmods.com/skyrim/mods/25859)
    - [ ] Install [WryeBash](https://www.nexusmods.com/skyrim/mods/1840/)
    - [ ] Install [Nexus Mod Manager](http://www.nexusmods.com/skyrim/mods/modmanager/?) and select all the DLCs
+   - [ ] Install [SKSE](http://skse.silverlock.org/)
+   - [ ] [LOOT](http://loot.github.io/) = Included in Mod Organizer
    - [ ] Test
 1. NVIDIA Settings
    - [ ] Enable [GeForce Experience in-game FPS counter](https://www.geforce.com/whats-new/articles/geforce-experience-2-1-released)
@@ -38,7 +40,7 @@
        DefaultHeapInitialAllocMB= <default heap initial allocation size in megabytes, vanilla size is 512>, maybe use 768
        ScrapHeapSizeMB= <scrap heap size in megabytes, vanilla size is 256>, maybe use 256
        ```
-   - [ ] [LOOT](http://loot.github.io/) = Included in Mod Organizer
+   - [ ] [TES5Edit on Bethesda's DLCs](https://www.youtube.com/watch?v=fw3g_N1jcZQ)
    - [ ] [ENBoost](https://www.nexusmods.com/skyrim/mods/73618/) = Better use of game memory
 1. Install Bug Fixes and Realism Fixes
    - [ ] [Unofficial Skryim Legendary Patch](https://www.nexusmods.com/skyrim/mods/71214)
@@ -78,7 +80,6 @@
    - [ ] [Save Hotkey ArchMod](http://www.nexusmods.com/skyrim/mods/17329/?)
    - [ ] [A Quality World Map - With Roads](http://www.nexusmods.com/skyrim/mods/4929/?)
 1. Final clean-up and performance tuning
-   - [ ] [TES5Edit on Bethesda's DLCs](https://www.youtube.com/watch?v=fw3g_N1jcZQ)
    - [ ] Create Wrye Bash Patch
 1. Game Balance
    - [ ] [Requiem](http://www.nexusmods.com/skyrim/mods/19281/?) = Harder at higher levels, rebalanced potions, re-order perk tree, Carry weight made more difficult, Enchantment balanced, item weight balanced, rebalanced lock picking
