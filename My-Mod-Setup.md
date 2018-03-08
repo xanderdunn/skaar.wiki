@@ -80,7 +80,7 @@
    - [ ] [Save Hotkey ArchMod](http://www.nexusmods.com/skyrim/mods/17329/?)
    - [ ] [A Quality World Map - With Roads](http://www.nexusmods.com/skyrim/mods/4929/?)
 1. Final clean-up and performance tuning
-   - [ ] Create Wrye Bash Patch
+   - [ ] Create a Wrye Bash [Bashed Patch](http://wiki.step-project.com/Bashed_Patch)
 1. Game Balance
    - [ ] [Requiem](http://www.nexusmods.com/skyrim/mods/19281/?) = Harder at higher levels, rebalanced potions, re-order perk tree, Carry weight made more difficult, Enchantment balanced, item weight balanced, rebalanced lock picking
      - [ ] [Patches](https://www.nexusmods.com/skyrim/mods/61621/)
