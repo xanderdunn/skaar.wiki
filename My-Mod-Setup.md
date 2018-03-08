@@ -158,12 +158,12 @@
    - Look at GPU load, CPU load, and FPS together.  Is the CPU or GPU under greater stress?
 
 #### Content Mods, Maybe Later
-    - [ ] [Temple of Kruziik](https://www.nexusmods.com/skyrim/mods/68605/)
-    - [ ] [Wheeze's Dungeon Pack 1](https://www.nexusmods.com/skyrim/mods/13128/)
-    - [ ] [Heimfeigr](https://www.nexusmods.com/skyrim/mods/42616)
-    - [ ] [ThirteenOranges Mods](http://steamcommunity.com/sharedfiles/filedetails/?id=122036928)
-    - [ ] [The Paarthurnax Dilemma](https://www.nexusmods.com/skyrim/mods/18465/) = Change the Blades main quest
-    - [ ] [Dragon Carved Set](https://www.nexusmods.com/skyrim/mods/66130/)
-    - [ ] [Dreamborne](https://www.nexusmods.com/skyrim/mods/79826/)
-    - [ ] [Legacy of Dragonborn](https://www.nexusmods.com/skyrim/mods/52248/?)
-    - [ ] [Undeath](https://www.nexusmods.com/skyrim/mods/40607/?)
+- [ ] [Temple of Kruziik](https://www.nexusmods.com/skyrim/mods/68605/)
+- [ ] [Wheeze's Dungeon Pack 1](https://www.nexusmods.com/skyrim/mods/13128/)
+- [ ] [Heimfeigr](https://www.nexusmods.com/skyrim/mods/42616)
+- [ ] [ThirteenOranges Mods](http://steamcommunity.com/sharedfiles/filedetails/?id=122036928)
+- [ ] [The Paarthurnax Dilemma](https://www.nexusmods.com/skyrim/mods/18465/) = Change the Blades main quest
+- [ ] [Dragon Carved Set](https://www.nexusmods.com/skyrim/mods/66130/)
+- [ ] [Dreamborne](https://www.nexusmods.com/skyrim/mods/79826/)
+- [ ] [Legacy of Dragonborn](https://www.nexusmods.com/skyrim/mods/52248/?)
+- [ ] [Undeath](https://www.nexusmods.com/skyrim/mods/40607/?)
