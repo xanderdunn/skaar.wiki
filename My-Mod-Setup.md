@@ -6,15 +6,15 @@
    - [ ] Screenshot-able save game where a lot of sky, distant areas, water, and grass are visible in the current view
    - [ ] Store these on a thumb drive
 1. Skyrim fresh install with high resolution texture pack DLC and all settings maxed-out
-   - [ ] Update Windows
+   - [x] Update Windows
    - [x] Update DirectX 9
    - [x] Update NVIDIA driver.  Don’t use NVIDIA 320.xx drivers.  User earlier or later.
    - [x] Install Skyrim with all DLCs
-   - [ ] Install Creation Kit and set auto save to 1 minute
-   - [ ] Install [TES5Edit](https://www.nexusmods.com/skyrim/mods/25859)
+   - [x] Install Creation Kit and set auto save to 1 minute
+   - [x] Install [TES5Edit](https://www.nexusmods.com/skyrim/mods/25859)
    - [ ] Install [WryeBash](https://www.nexusmods.com/skyrim/mods/1840/)
    - [x] Install [Nexus Mod Manager](http://www.nexusmods.com/skyrim/mods/modmanager/?) and select all the DLCs
-   - [ ] [LOOT](http://loot.github.io/) = Included in Mod Organizer
+   - [x] [LOOT](http://loot.github.io/) = Included in Mod Organizer
    - [ ] Test
 1. NVIDIA Settings
    - [ ] Enable [GeForce Experience in-game FPS counter](https://www.geforce.com/whats-new/articles/geforce-experience-2-1-released)
