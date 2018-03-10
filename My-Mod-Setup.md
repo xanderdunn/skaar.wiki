@@ -7,13 +7,13 @@
    - [ ] Store these on a thumb drive
 1. Skyrim fresh install with high resolution texture pack DLC and all settings maxed-out
    - [ ] Update Windows
-   - [ ] Update DirectX 9
-   - [ ] Update NVIDIA driver.  Don’t use NVIDIA 320.xx drivers.  User earlier or later.
-   - [ ] Install Skyrim with all DLCs
+   - [x] Update DirectX 9
+   - [x] Update NVIDIA driver.  Don’t use NVIDIA 320.xx drivers.  User earlier or later.
+   - [x] Install Skyrim with all DLCs
    - [ ] Install Creation Kit and set auto save to 1 minute
    - [ ] Install [TES5Edit](https://www.nexusmods.com/skyrim/mods/25859)
    - [ ] Install [WryeBash](https://www.nexusmods.com/skyrim/mods/1840/)
-   - [ ] Install [Nexus Mod Manager](http://www.nexusmods.com/skyrim/mods/modmanager/?) and select all the DLCs
+   - [x] Install [Nexus Mod Manager](http://www.nexusmods.com/skyrim/mods/modmanager/?) and select all the DLCs
    - [ ] [LOOT](http://loot.github.io/) = Included in Mod Organizer
    - [ ] Test
 1. NVIDIA Settings
