@@ -116,6 +116,7 @@ Be aware that Skyrim vanilla (even with all the DLCs) if incompatible in many wa
 
 #### Resources
   - [Stability considerations](http://www.nexusmods.com/skyrim/articles/801/?)
+  - [ENB Stability](https://www.nexusmods.com/skyrim/mods/50214/?)
 
 #### Rejected/Not Needed
 - [Lush Trees and Grass](http://www.nexusmods.com/skyrim/mods/3288/?)
