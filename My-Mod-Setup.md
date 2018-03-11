@@ -1,3 +1,5 @@
+Be aware that Skyrim vanilla (even with all the DLCs) if incompatible in many ways with Skyrim Special Edition.  For instance, saved games are not interchangable.  Mods on Skyrim Nexus can not be immediately installed between vanilla/SE.  Although some happen to be compatible, many are not.  For example, a mod made for vanilla Skyrim with a .bsa is not compatible with vanilla Skyrim.  As of this writing, many mods are not yet compatible with Skyrim Special Edition.
+
 1. Create testing save games
    - [ ] Inside the Whiterun temple basement where all the smoke is
    - [ ] Whiterun outdoor plains in day-time with water, grass, sky, and distant mountains
@@ -12,22 +14,16 @@
    - [x] Install Skyrim with all DLCs
    - [x] Install Creation Kit and set auto save to 1 minute
    - [x] Install [TES5Edit](https://www.nexusmods.com/skyrim/mods/25859)
-   - [ ] Install [WryeBash](https://www.nexusmods.com/skyrim/mods/1840/)
+   - [x] Install [WryeBash](https://www.nexusmods.com/skyrim/mods/1840/)
    - [x] Install [Nexus Mod Manager](http://www.nexusmods.com/skyrim/mods/modmanager/?) and select all the DLCs
    - [x] [LOOT](http://loot.github.io/) = Included in Mod Organizer
-   - [ ] Test
 1. NVIDIA Settings
-   - [ ] Enable [GeForce Experience in-game FPS counter](https://www.geforce.com/whats-new/articles/geforce-experience-2-1-released)
+   - [x] Enable [GeForce Experience in-game FPS counter](https://www.geforce.com/whats-new/articles/geforce-experience-2-1-released)
    - [ ] Run the [Widescreen Fixer](https://www.widescreenfixer.org/) to fix Skyrim's menus
-     - Use [GPUz](http://www.techpowerup.com/gpuz/) to test that PCIe 3.0 is actually active
-   - [ ] Apply registry tweaks to disable the [Powermizer](http://forum.notebookreview.com/gaming-software-graphics-cards/261929-disable-powermizer-tested.html)
-   - [ ] NVIDIA Inspector
-     - Are there are settings for power saving?  Disable it.
-     - Are there any settings for the boost?  Disable it.
-     - [ ] Cap FPS at 60, this is necessary to prevent game bugs when FPS goes higher than this
+   - [x] Use [GPUz](http://www.techpowerup.com/gpuz/) to test that both GPUs are running at PCIe x16
    - [ ] Test
 1. Install Early Requirements
-   - [ ] [SKSE](http://skse.silverlock.org/)
+   - [x] [SKSE](http://skse.silverlock.org/)
      - [ ] Add Data\SKSE\skse.ini to enable memory improvements: 
        ```
        [Display]
@@ -51,8 +47,8 @@
    - [ ] [ENBoost](https://www.nexusmods.com/skyrim/mods/73618/) = Better use of game memory
    - [ ] [Java JRE](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
 1. Install Bug Fixes and Realism Fixes
-   - [ ] [Unofficial Skryim Legendary Patch](https://www.nexusmods.com/skyrim/mods/71214)
-   - [ ] [Unofficial High Resolution Patch](http://www.nexusmods.com/skyrim/mods/31255/?)
+   - [x] [Unofficial Skryim Legendary Patch](https://www.nexusmods.com/skyrim/mods/71214)
+   - [x] [Unofficial High Resolution Patch](http://www.nexusmods.com/skyrim/mods/31255/?)
    - [ ] [Realistic Ragdolls and Force](http://www.nexusmods.com/skyrim/mods/601/?)
    - [ ] [Brawl Bugs Patch](http://www.nexusmods.com/skyrim/mods/24020/?)
    - [ ] [Dead Body Collision Fix](http://www.nexusmods.com/skyrim/mods/30947/?)
@@ -78,7 +74,7 @@
    - [ ] [Expanded Towns and Cities](https://www.nexusmods.com/skyrim/mods/13608/?)
    - [ ] Run LOOT and Test
 1. UI
-   - [ ] [SkyUI](http://www.nexusmods.com/skyrim/mods/3863/?)
+   - [x] [SkyUI](http://www.nexusmods.com/skyrim/mods/3863/?)
    - [ ] [iHUD](http://www.nexusmods.com/skyrim/mods/3222/?)
    - [ ] [Better Dialogue Controls](http://www.nexusmods.com/skyrim/mods/27371/?)
    - [ ] [Better Message Box Controls](http://www.nexusmods.com/skyrim/mods/28170/?t)
