@@ -1,12 +1,5 @@
 Be aware that Skyrim vanilla (even with all the DLCs) if incompatible in many ways with Skyrim Special Edition.  For instance, saved games are not interchangable.  Mods on Skyrim Nexus can not be immediately installed between vanilla/SE.  Although some happen to be compatible, many are not.  For example, a mod made for vanilla Skyrim with a .bsa is not compatible with vanilla Skyrim.  As of this writing, many mods are not yet compatible with Skyrim Special Edition. [Example](https://requiem.atlassian.net/wiki/spaces/RD/blog/2018/02/07/408256513/Requiem+2.0.0+-+The+Phantom+Agony+unleashed)
 
-1. Create testing save games
-   - [ ] Inside the Whiterun temple basement where all the smoke is
-   - [ ] Whiterun outdoor plains in day-time with water, grass, sky, and distant mountains
-   - [ ] Whiterun outdoor plains during a thunderstorm
-   - [ ] Whiterun outdoor plains in night-time
-   - [ ] Screenshot-able save game where a lot of sky, distant areas, water, and grass are visible in the current view
-   - [ ] Store these on a thumb drive
 1. Skyrim fresh install with high resolution texture pack DLC and all settings maxed-out
    - [x] Update Windows
    - [x] Update DirectX 9
@@ -83,50 +76,45 @@ Be aware that Skyrim vanilla (even with all the DLCs) if incompatible in many wa
 1. ENB + Basic Improved Visuals
    - [x] [Climates of Tamriel](http://www.nexusmods.com/skyrim/mods/17802/?) (Base File, Dawnguard Patch, Dragonborn Patch, Sounds Overhauls)
    - [x] [Realistic Lighting Overhaul](http://www.nexusmods.com/skyrim/mods/30450/?), excluding weather module
-   - [ ] [RealVision ENB](http://www.nexusmods.com/skyrim/mods/30936/?), including skyrim.ini and skyrimprefs.ini file
-   - [ ] [ENBoost](https://www.nexusmods.com/skyrim/mods/73618/) = Better use of game memory
+   - [x] [RealVision ENB](http://www.nexusmods.com/skyrim/mods/30936/?), including skyrim.ini and skyrimprefs.ini file
 1. UI
-   - [ ] [iHUD](http://www.nexusmods.com/skyrim/mods/3222/?)
-   - [ ] [Another Sorting Mod](http://www.nexusmods.com/skyrim/mods/32145/?tab=2&navtag=http%3A%2F%2Fwww.nexusmods.com%2Fskyrim%2Fajax%2Fmodfiles%2F%3Fid%3D32145&pUp=1) + [Organized Books](http://www.nexusmods.com/skyrim/mods/26913/?)
-   - [ ] [Vendor Sale Delay - GONE](http://www.nexusmods.com/skyrim/mods/34224/?)
-   - [ ] [More Hotkeys Please](http://www.nexusmods.com/skyrim/mods/23416/?)
+   - [x] [iHUD](http://www.nexusmods.com/skyrim/mods/3222/?)
+   - [x] [Another Sorting Mod](http://www.nexusmods.com/skyrim/mods/32145/?tab=2&navtag=http%3A%2F%2Fwww.nexusmods.com%2Fskyrim%2Fajax%2Fmodfiles%2F%3Fid%3D32145&pUp=1) + [Organized Books](http://www.nexusmods.com/skyrim/mods/26913/?)
+   - [x] [Vendor Sale Delay - GONE](http://www.nexusmods.com/skyrim/mods/34224/?)
+   - [x] [More Hotkeys Please](http://www.nexusmods.com/skyrim/mods/23416/?)
      - Be wary of this when associating hotkeys with user-enchanted items.  It doesn't load the user enchanted item this way.
-   - [ ] [Loadout](http://www.nexusmods.com/skyrim/mods/34593/?)
-   - [ ] [Known Spells](http://www.nexusmods.com/skyrim/mods/22562/?)
-   - [ ] [Save Hotkey ArchMod](http://www.nexusmods.com/skyrim/mods/17329/?)
-   - [ ] [A Quality World Map - With Roads](http://www.nexusmods.com/skyrim/mods/4929/?)
+   - [x] [Loadout](http://www.nexusmods.com/skyrim/mods/34593/?)
+   - [x] [Known Spells](http://www.nexusmods.com/skyrim/mods/22562/?)
+   - [x] [Save Hotkey ArchMod](http://www.nexusmods.com/skyrim/mods/17329/?)
+   - [x] [A Quality World Map - With Roads](http://www.nexusmods.com/skyrim/mods/4929/?)
 1. Game Balance
-   - [ ] [Requiem](http://www.nexusmods.com/skyrim/mods/19281/?) = Harder at higher levels, rebalanced potions, re-order perk tree, Carry weight made more difficult, Enchantment balanced, item weight balanced, rebalanced lock picking
+   - [x] [Requiem](http://www.nexusmods.com/skyrim/mods/19281/?) = Harder at higher levels, rebalanced potions, re-order perk tree, Carry weight made more difficult, Enchantment balanced, item weight balanced, rebalanced lock picking
      - [ ] [Patches](https://www.nexusmods.com/skyrim/mods/61621/)
-   - [ ] Backup the Skyrim installation
 1. If the minimum FPS is still above 40, install Improved Textures
-    - [ ] [Ruins Clutter Improved](http://www.nexusmods.com/skyrim/mods/14227/?)
-    - [ ] [Sky Falls and Sky Mills](http://www.nexusmods.com/skyrim/mods/40564/?)
+    - [x] [Ruins Clutter Improved](http://www.nexusmods.com/skyrim/mods/14227/?)
+    - [x] [Sky Falls and Sky Mills](http://www.nexusmods.com/skyrim/mods/40564/?)
     - [ ] [Skyrim HD - 2K Textures](http://www.nexusmods.com/skyrim/mods/607/?) - Skyrim HD v1_5 FULL (Landscape, Dungeons, Towns, Misc, Riften)
     - [ ] [Vivid Landscapes - All in One](https://www.nexusmods.com/skyrim/mods/49344/)
-    - [ ] [Detailed Rugs](http://www.nexusmods.com/skyrim/mods/29608/?)
+    - [x] [Detailed Rugs](http://www.nexusmods.com/skyrim/mods/29608/?)
 1. If the minimum FPS is still above 40, install further improved textures
     - [ ] [Skyrim Flora Overhaul](http://www.nexusmods.com/skyrim/mods/141/?) (Base File, Diverse Pine Colors, Diverse Aspen Colors)
     - [ ] [Natural Grass Texture Floor](http://www.nexusmods.com/skyrim/mods/30164/?#)
     - [ ] [Tree Variation](http://www.nexusmods.com/skyrim/mods/3812/?)
     - [ ] [High Definition Ivy](http://www.nexusmods.com/skyrim/mods/30971/?)
-    - [ ] [Realistic Water 2](http://www.nexusmods.com/skyrim/mods/41076/?)
-    - [ ] [Watercolor for ENB and Watercolor 2](http://www.nexusmods.com/skyrim/mods/48938/?)
-    - [ ] [Dust Effects](http://www.nexusmods.com/skyrim/mods/44201/?) = Smoother, more realistic dust
-    - [ ] [Realistic Smoke and Embers](http://www.nexusmods.com/skyrim/mods/836/?)
-    - [ ] [Warpaint and Dirt](http://www.nexusmods.com/skyrim/mods/29977/?) = Greatly improved face warpaint
-    - [ ] [Immersive Soul Gems](http://www.nexusmods.com/skyrim/mods/48785/?) = Beautiful soul gem textures
+    - [x] [Realistic Water 2](http://www.nexusmods.com/skyrim/mods/41076/?)
+    - [x] [Watercolor for ENB and Watercolor 2](http://www.nexusmods.com/skyrim/mods/48938/?)
+    - [x] [Dust Effects](http://www.nexusmods.com/skyrim/mods/44201/?) = Smoother, more realistic dust
+    - [x] [Realistic Smoke and Embers](http://www.nexusmods.com/skyrim/mods/836/?)
+    - [x] [Warpaint and Dirt](http://www.nexusmods.com/skyrim/mods/29977/?) = Greatly improved face warpaint
+    - [x] [Immersive Soul Gems](http://www.nexusmods.com/skyrim/mods/48785/?) = Beautiful soul gem textures
     - [ ] [Visible Windows](http://www.nexusmods.com/skyrim/mods/6971/?) = Smoother, more realistic looking windows
-    - [ ] [Real Clouds](http://www.nexusmods.com/skyrim/mods/39450/?).  Be very cautious.  There isn't 
-    - [ ] [True Storms](https://www.nexusmods.com/skyrimspecialedition/mods/2472/)
+    - [ ] [Real Clouds](http://www.nexusmods.com/skyrim/mods/39450/?).  Be very cautious.
+    - [x] [True Storms](https://www.nexusmods.com/skyrimspecialedition/mods/2472/)
     - [ ] [2X Clothing Remix](https://www.nexusmods.com/skyrim/mods/5603/?)
 1. Final clean-up and performance tuning
-   - [ ] [TES5Edit on Bethesda's DLCs](https://www.youtube.com/watch?v=fw3g_N1jcZQ)
-   - [ ] [Merge plugins](https://www.nexusmods.com/skyrim/mods/69905)
-   - [ ] Create a Wrye Bash [Bashed Patch](http://wiki.step-project.com/Bashed_Patch)
+   - [x] [TES5Edit on Bethesda's DLCs](https://www.youtube.com/watch?v=fw3g_N1jcZQ)
 
 #### Resources
-  - [Flawless Widescreen](https://www.flawlesswidescreen.org/) = Try if you have any problems with Skyrim across all your screens
   - [Stability considerations](http://www.nexusmods.com/skyrim/articles/801/?)
 
 #### Rejected/Not Needed
@@ -148,6 +136,14 @@ Be aware that Skyrim vanilla (even with all the DLCs) if incompatible in many wa
    - Everything feels smooth
    - FPS doesn't go below 40
    - Look at GPU load, CPU load, and FPS together.  Is the CPU or GPU under greater stress?
+
+#### Good in-game locations to test FPS and stability
+- Inside the Whiterun temple basement where all the smoke is
+- Whiterun outdoor plains in day-time with water, grass, sky, and distant mountains
+- Whiterun outdoor plains during a thunderstorm
+- Whiterun outdoor plains in night-time
+- Screenshot-able save game where a lot of sky, distant areas, water, and grass are visible in the current view
+- Store these on a thumb drive
 
 #### Content Mods, Maybe Later
 - [ ] [Temple of Kruziik](https://www.nexusmods.com/skyrim/mods/68605/)
