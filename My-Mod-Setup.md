@@ -42,7 +42,7 @@ Be aware that Skyrim vanilla (even with all the DLCs) if incompatible in many wa
        DefaultHeapInitialAllocMB= <default heap initial allocation size in megabytes, vanilla size is 512>, maybe use 768
        ScrapHeapSizeMB= <scrap heap size in megabytes, vanilla size is 256>, maybe use 256
        ```
-   - [x] skyrimprefs.ini
+   - [x] skyrimprefs.ini.  [List of all options](http://wiki.step-project.com/Guide:SkyrimPrefs_INI)
      ```
      [GamePlay]
      bShowFloatingQuestMarkers=0
