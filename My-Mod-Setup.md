@@ -53,8 +53,6 @@ Be aware that Skyrim vanilla (even with all the DLCs) if incompatible in many wa
      iWaterMultiSamples=0
      iMultiSample=0
      ```
-   - [ ] [TES5Edit on Bethesda's DLCs](https://www.youtube.com/watch?v=fw3g_N1jcZQ)
-   - [ ] [ENBoost](https://www.nexusmods.com/skyrim/mods/73618/) = Better use of game memory
    - [x] [Java JRE](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
 1. Install Bug Fixes and Realism Fixes
    - [x] [Unofficial Skryim Legendary Patch](https://www.nexusmods.com/skyrim/mods/71214)
@@ -66,7 +64,7 @@ Be aware that Skyrim vanilla (even with all the DLCs) if incompatible in many wa
    - [x] [Smarter Combat Music](http://www.nexusmods.com/skyrim/mods/51617/?tab=2&navtag=http%3A%2F%2Fwww.nexusmods.com%2Fskyrim%2Fajax%2Fmodfiles%2F%3Fid%3D51617&pUp=1) = Combat music doesn't give away that an NPC has spotted you.  
    - [x] [Smoking Torches](https://www.nexusmods.com/skyrim/mods/35819)
    - [x] [Acquisitive Soul Gems](https://www.nexusmods.com/skyrim/mods/65975/)
-   - [ ] Sounds of Skyrim ([The Wilds](http://www.nexusmods.com/skyrim/mods/10886/?), [The Dungeons](http://www.nexusmods.com/skyrim/mods/8601/?), [Civilization](http://www.nexusmods.com/skyrim/mods/20193/?))
+   - [x] Sounds of Skyrim ([The Wilds](http://www.nexusmods.com/skyrim/mods/10886/?), [The Dungeons](http://www.nexusmods.com/skyrim/mods/8601/?), [Civilization](http://www.nexusmods.com/skyrim/mods/20193/?))
    - [x] [Female Vampires Have Fangs](http://www.nexusmods.com/skyrim/mods/22522/?)
    - [x] [Multiple Lyncanthropy Regift](http://www.nexusmods.com/skyrim/mods/23421/?)
    - [x] [Realistic Crime Radius](http://www.nexusmods.com/skyrim/mods/8078/?)
@@ -74,14 +72,19 @@ Be aware that Skyrim vanilla (even with all the DLCs) if incompatible in many wa
    - [x] [Burn Freeze Shock Effects](http://www.nexusmods.com/skyrim/mods/14692/?)
    - [x] [Deadly Spell Impacts](http://www.nexusmods.com/skyrim/mods/2947/?)
    - [x] [Spells will Give Off Light](http://www.nexusmods.com/skyrim/mods/8479/?)
-   - [ ] [Enhanced Blood Textures](http://www.nexusmods.com/skyrim/mods/60/?)
-   - [ ] [Training Dummies Provide XP](http://www.nexusmods.com/skyrim/mods/26491/?)
-   - [ ] [Run for your lives](http://www.nexusmods.com/skyrim/mods/23906/?)
-   - [ ] [No More Glowing Edges](http://www.nexusmods.com/skyrim/mods/34981/?)
-   - [ ] [Magical College of Winterhold](https://www.nexusmods.com/skyrim/mods/83280?tab=description)
-   - [ ] [Immersive Citizens Overhaul](https://www.nexusmods.com/skyrim/mods/65013/)
-   - [ ] [Expanded Towns and Cities](https://www.nexusmods.com/skyrim/mods/13608/?)
-   - [ ] Run LOOT and Test
+   - [x] [Enhanced Blood Textures](http://www.nexusmods.com/skyrim/mods/60/?)
+   - [x] [Training Dummies Provide XP](http://www.nexusmods.com/skyrim/mods/26491/?)
+   - [x] [Run for your lives](http://www.nexusmods.com/skyrim/mods/23906/?)
+   - [x] [No More Glowing Edges](http://www.nexusmods.com/skyrim/mods/34981/?)
+   - [x] [Magical College of Winterhold](https://www.nexusmods.com/skyrim/mods/83280?tab=description)
+   - [x] [Immersive Citizens Overhaul](https://www.nexusmods.com/skyrim/mods/65013/)
+   - [x] [Static Mesh Improvement Mod](http://www.nexusmods.com/skyrim/mods/8655/?)
+   - [x] [Expanded Towns and Cities](https://www.nexusmods.com/skyrim/mods/13608/?)
+1. ENB + Basic Improved Visuals
+   - [x] [Climates of Tamriel](http://www.nexusmods.com/skyrim/mods/17802/?) (Base File, Dawnguard Patch, Dragonborn Patch, Sounds Overhauls)
+   - [x] [Realistic Lighting Overhaul](http://www.nexusmods.com/skyrim/mods/30450/?), excluding weather module
+   - [ ] [RealVision ENB](http://www.nexusmods.com/skyrim/mods/30936/?), including skyrim.ini and skyrimprefs.ini file
+   - [ ] [ENBoost](https://www.nexusmods.com/skyrim/mods/73618/) = Better use of game memory
 1. UI
    - [ ] [iHUD](http://www.nexusmods.com/skyrim/mods/3222/?)
    - [ ] [Another Sorting Mod](http://www.nexusmods.com/skyrim/mods/32145/?tab=2&navtag=http%3A%2F%2Fwww.nexusmods.com%2Fskyrim%2Fajax%2Fmodfiles%2F%3Fid%3D32145&pUp=1) + [Organized Books](http://www.nexusmods.com/skyrim/mods/26913/?)
@@ -92,26 +95,16 @@ Be aware that Skyrim vanilla (even with all the DLCs) if incompatible in many wa
    - [ ] [Known Spells](http://www.nexusmods.com/skyrim/mods/22562/?)
    - [ ] [Save Hotkey ArchMod](http://www.nexusmods.com/skyrim/mods/17329/?)
    - [ ] [A Quality World Map - With Roads](http://www.nexusmods.com/skyrim/mods/4929/?)
-1. Final clean-up and performance tuning
-   - [ ] [Merge plugins](https://www.nexusmods.com/skyrim/mods/69905)
-   - [ ] Create a Wrye Bash [Bashed Patch](http://wiki.step-project.com/Bashed_Patch)
 1. Game Balance
    - [ ] [Requiem](http://www.nexusmods.com/skyrim/mods/19281/?) = Harder at higher levels, rebalanced potions, re-order perk tree, Carry weight made more difficult, Enchantment balanced, item weight balanced, rebalanced lock picking
      - [ ] [Patches](https://www.nexusmods.com/skyrim/mods/61621/)
-   - [ ] Run LOOT and Test
    - [ ] Backup the Skyrim installation
-1. ENB + Basic Improved Visuals
-   - [ ] [Climates of Tamriel](http://www.nexusmods.com/skyrim/mods/17802/?) (Base File, Dawnguard Patch, Dragonborn Patch, Sounds Overhauls)
-   - [ ] [Realistic Lighting Overhaul](http://www.nexusmods.com/skyrim/mods/30450/?), excluding weather module
-   - [ ] [RealVision ENB](http://www.nexusmods.com/skyrim/mods/30936/?), including skyrim.ini and skyrimprefs.ini file
 1. If the minimum FPS is still above 40, install Improved Textures
     - [ ] [Ruins Clutter Improved](http://www.nexusmods.com/skyrim/mods/14227/?)
     - [ ] [Sky Falls and Sky Mills](http://www.nexusmods.com/skyrim/mods/40564/?)
-    - [ ] [Static Mesh Improvement Mod](http://www.nexusmods.com/skyrim/mods/8655/?)
     - [ ] [Skyrim HD - 2K Textures](http://www.nexusmods.com/skyrim/mods/607/?) - Skyrim HD v1_5 FULL (Landscape, Dungeons, Towns, Misc, Riften)
     - [ ] [Vivid Landscapes - All in One](https://www.nexusmods.com/skyrim/mods/49344/)
     - [ ] [Detailed Rugs](http://www.nexusmods.com/skyrim/mods/29608/?)
-    - [ ] Run LOOT and Test
 1. If the minimum FPS is still above 40, install further improved textures
     - [ ] [Skyrim Flora Overhaul](http://www.nexusmods.com/skyrim/mods/141/?) (Base File, Diverse Pine Colors, Diverse Aspen Colors)
     - [ ] [Natural Grass Texture Floor](http://www.nexusmods.com/skyrim/mods/30164/?#)
@@ -127,7 +120,10 @@ Be aware that Skyrim vanilla (even with all the DLCs) if incompatible in many wa
     - [ ] [Real Clouds](http://www.nexusmods.com/skyrim/mods/39450/?).  Be very cautious.  There isn't 
     - [ ] [True Storms](https://www.nexusmods.com/skyrimspecialedition/mods/2472/)
     - [ ] [2X Clothing Remix](https://www.nexusmods.com/skyrim/mods/5603/?)
-    - [ ] Run LOOT and Test
+1. Final clean-up and performance tuning
+   - [ ] [TES5Edit on Bethesda's DLCs](https://www.youtube.com/watch?v=fw3g_N1jcZQ)
+   - [ ] [Merge plugins](https://www.nexusmods.com/skyrim/mods/69905)
+   - [ ] Create a Wrye Bash [Bashed Patch](http://wiki.step-project.com/Bashed_Patch)
 
 #### Resources
   - [Flawless Widescreen](https://www.flawlesswidescreen.org/) = Try if you have any problems with Skyrim across all your screens
