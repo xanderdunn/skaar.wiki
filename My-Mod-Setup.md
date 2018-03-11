@@ -1,4 +1,4 @@
-Be aware that Skyrim vanilla (even with all the DLCs) if incompatible in many ways with Skyrim Special Edition.  For instance, saved games are not interchangable.  Mods on Skyrim Nexus can not be immediately installed between vanilla/SE.  Although some happen to be compatible, many are not.  For example, a mod made for vanilla Skyrim with a .bsa is not compatible with vanilla Skyrim.  As of this writing, many mods are not yet compatible with Skyrim Special Edition.
+Be aware that Skyrim vanilla (even with all the DLCs) if incompatible in many ways with Skyrim Special Edition.  For instance, saved games are not interchangable.  Mods on Skyrim Nexus can not be immediately installed between vanilla/SE.  Although some happen to be compatible, many are not.  For example, a mod made for vanilla Skyrim with a .bsa is not compatible with vanilla Skyrim.  As of this writing, many mods are not yet compatible with Skyrim Special Edition. [Example](https://requiem.atlassian.net/wiki/spaces/RD/blog/2018/02/07/408256513/Requiem+2.0.0+-+The+Phantom+Agony+unleashed)
 
 1. Create testing save games
    - [ ] Inside the Whiterun temple basement where all the smoke is
@@ -17,9 +17,15 @@ Be aware that Skyrim vanilla (even with all the DLCs) if incompatible in many wa
    - [x] Install [WryeBash](https://www.nexusmods.com/skyrim/mods/1840/)
    - [x] Install [Nexus Mod Manager](http://www.nexusmods.com/skyrim/mods/modmanager/?) and select all the DLCs
    - [x] [LOOT](http://loot.github.io/) = Included in Mod Organizer
+1. For Testing
+   - [x] [Skip Intro](https://www.nexusmods.com/skyrim/mods/3325/)
+   - [x] [KenMod - Skip Bethesda Intro](http://www.nexusmods.com/skyrim/mods/100/?)
+   - [x] [SkyUI](http://www.nexusmods.com/skyrim/mods/3863/?)
+   - [x] [Better Dialogue Controls](http://www.nexusmods.com/skyrim/mods/27371/?)
+   - [x] [Better Message Box Controls](http://www.nexusmods.com/skyrim/mods/28170/?t)
 1. NVIDIA Settings
    - [x] Enable [GeForce Experience in-game FPS counter](https://www.geforce.com/whats-new/articles/geforce-experience-2-1-released)
-   - [ ] Run the [Widescreen Fixer](https://www.widescreenfixer.org/) to fix Skyrim's menus
+   - [ ] Run the [Widescreen Fixer](https://www.widescreenfixer.org/) to fix Skyrim's menus or [Flawless Widescreen](https://www.flawlesswidescreen.org/)
    - [x] Use [GPUz](http://www.techpowerup.com/gpuz/) to test that both GPUs are running at PCIe x16
    - [ ] Test
 1. Install Early Requirements
@@ -36,7 +42,7 @@ Be aware that Skyrim vanilla (even with all the DLCs) if incompatible in many wa
        DefaultHeapInitialAllocMB= <default heap initial allocation size in megabytes, vanilla size is 512>, maybe use 768
        ScrapHeapSizeMB= <scrap heap size in megabytes, vanilla size is 256>, maybe use 256
        ```
-   - [ ] skyrimprefs.ini
+   - [x] skyrimprefs.ini
      ```
      [GamePlay]
      bShowFloatingQuestMarkers=0
@@ -45,14 +51,13 @@ Be aware that Skyrim vanilla (even with all the DLCs) if incompatible in many wa
      ```
    - [ ] [TES5Edit on Bethesda's DLCs](https://www.youtube.com/watch?v=fw3g_N1jcZQ)
    - [ ] [ENBoost](https://www.nexusmods.com/skyrim/mods/73618/) = Better use of game memory
-   - [ ] [Java JRE](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
+   - [x] [Java JRE](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
 1. Install Bug Fixes and Realism Fixes
    - [x] [Unofficial Skryim Legendary Patch](https://www.nexusmods.com/skyrim/mods/71214)
    - [x] [Unofficial High Resolution Patch](http://www.nexusmods.com/skyrim/mods/31255/?)
    - [ ] [Realistic Ragdolls and Force](http://www.nexusmods.com/skyrim/mods/601/?)
    - [ ] [Brawl Bugs Patch](http://www.nexusmods.com/skyrim/mods/24020/?)
    - [ ] [Dead Body Collision Fix](http://www.nexusmods.com/skyrim/mods/30947/?)
-   - [ ] [KenMod - Skip Bethesda Intro](http://www.nexusmods.com/skyrim/mods/100/?)
    - [ ] [Fires Hurt](http://www.nexusmods.com/skyrim/mods/28202/?)
    - [ ] [Smarter Combat Music](http://www.nexusmods.com/skyrim/mods/51617/?tab=2&navtag=http%3A%2F%2Fwww.nexusmods.com%2Fskyrim%2Fajax%2Fmodfiles%2F%3Fid%3D51617&pUp=1) = Combat music doesn't give away that an NPC has spotted you.  
    - [ ] [Smoking Torches](http://www.nexusmods.com/skyrim/mods/34981/?)
@@ -74,10 +79,7 @@ Be aware that Skyrim vanilla (even with all the DLCs) if incompatible in many wa
    - [ ] [Expanded Towns and Cities](https://www.nexusmods.com/skyrim/mods/13608/?)
    - [ ] Run LOOT and Test
 1. UI
-   - [x] [SkyUI](http://www.nexusmods.com/skyrim/mods/3863/?)
    - [ ] [iHUD](http://www.nexusmods.com/skyrim/mods/3222/?)
-   - [ ] [Better Dialogue Controls](http://www.nexusmods.com/skyrim/mods/27371/?)
-   - [ ] [Better Message Box Controls](http://www.nexusmods.com/skyrim/mods/28170/?t)
    - [ ] [Another Sorting Mod](http://www.nexusmods.com/skyrim/mods/32145/?tab=2&navtag=http%3A%2F%2Fwww.nexusmods.com%2Fskyrim%2Fajax%2Fmodfiles%2F%3Fid%3D32145&pUp=1) + [Organized Books](http://www.nexusmods.com/skyrim/mods/26913/?)
    - [ ] [Vendor Sale Delay - GONE](http://www.nexusmods.com/skyrim/mods/34224/?)
    - [ ] [More Hotkeys Please](http://www.nexusmods.com/skyrim/mods/23416/?)
