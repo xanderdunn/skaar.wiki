@@ -23,14 +23,14 @@ Be aware that Skyrim vanilla (even with all the DLCs) if incompatible in many wa
    - [x] [SkyUI](http://www.nexusmods.com/skyrim/mods/3863/?)
    - [x] [Better Dialogue Controls](http://www.nexusmods.com/skyrim/mods/27371/?)
    - [x] [Better Message Box Controls](http://www.nexusmods.com/skyrim/mods/28170/?t)
-1. NVIDIA Settings
-   - [x] Enable [GeForce Experience in-game FPS counter](https://www.geforce.com/whats-new/articles/geforce-experience-2-1-released)
-   - [ ] Run the [Widescreen Fixer](https://www.widescreenfixer.org/) to fix Skyrim's menus or [Flawless Widescreen](https://www.flawlesswidescreen.org/)
+1. Display Settings
    - [x] Use [GPUz](http://www.techpowerup.com/gpuz/) to test that both GPUs are running at PCIe x16
-   - [ ] Test
+   - [x] Enable [GeForce Experience in-game FPS counter](https://www.geforce.com/whats-new/articles/geforce-experience-2-1-released)
+   - [x] Disable Anti-Aliasing and Ambient Occlusion in NVIDIA settings panel for Skyrim
+   - [x] Run the [Widescreen Fixer](https://www.widescreenfixer.org/) to fix Skyrim's menus or [Flawless Widescreen](https://www.flawlesswidescreen.org/)
 1. Install Early Requirements
-   - [x] [SKSE](http://skse.silverlock.org/)
-     - [ ] Add Data\SKSE\skse.ini to enable memory improvements: 
+   - [x] Install [SKSE](http://skse.silverlock.org/)
+     - [x] Add Data\SKSE\skse.ini to enable memory improvements: 
        ```
        [Display]
        iTintTextureResolution=2048
@@ -48,6 +48,10 @@ Be aware that Skyrim vanilla (even with all the DLCs) if incompatible in many wa
      bShowFloatingQuestMarkers=0
      bShowQuestMarkers=0
      bShowCompass=0
+     
+     [Display]
+     iWaterMultiSamples=0
+     iMultiSample=0
      ```
    - [ ] [TES5Edit on Bethesda's DLCs](https://www.youtube.com/watch?v=fw3g_N1jcZQ)
    - [ ] [ENBoost](https://www.nexusmods.com/skyrim/mods/73618/) = Better use of game memory
@@ -55,21 +59,21 @@ Be aware that Skyrim vanilla (even with all the DLCs) if incompatible in many wa
 1. Install Bug Fixes and Realism Fixes
    - [x] [Unofficial Skryim Legendary Patch](https://www.nexusmods.com/skyrim/mods/71214)
    - [x] [Unofficial High Resolution Patch](http://www.nexusmods.com/skyrim/mods/31255/?)
-   - [ ] [Realistic Ragdolls and Force](http://www.nexusmods.com/skyrim/mods/601/?)
-   - [ ] [Brawl Bugs Patch](http://www.nexusmods.com/skyrim/mods/24020/?)
-   - [ ] [Dead Body Collision Fix](http://www.nexusmods.com/skyrim/mods/30947/?)
-   - [ ] [Fires Hurt](http://www.nexusmods.com/skyrim/mods/28202/?)
-   - [ ] [Smarter Combat Music](http://www.nexusmods.com/skyrim/mods/51617/?tab=2&navtag=http%3A%2F%2Fwww.nexusmods.com%2Fskyrim%2Fajax%2Fmodfiles%2F%3Fid%3D51617&pUp=1) = Combat music doesn't give away that an NPC has spotted you.  
-   - [ ] [Smoking Torches](http://www.nexusmods.com/skyrim/mods/34981/?)
-   - [ ] [Acquisitive Soul Gems](https://www.nexusmods.com/skyrim/mods/65975/)
+   - [x] [Realistic Ragdolls and Force](http://www.nexusmods.com/skyrim/mods/601/?)
+   - [x] [Brawl Bugs Patch](http://www.nexusmods.com/skyrim/mods/24020/?)
+   - [x] [Dead Body Collision Fix](http://www.nexusmods.com/skyrim/mods/30947/?)
+   - [x] [Fires Hurt](http://www.nexusmods.com/skyrim/mods/28202/?)
+   - [x] [Smarter Combat Music](http://www.nexusmods.com/skyrim/mods/51617/?tab=2&navtag=http%3A%2F%2Fwww.nexusmods.com%2Fskyrim%2Fajax%2Fmodfiles%2F%3Fid%3D51617&pUp=1) = Combat music doesn't give away that an NPC has spotted you.  
+   - [x] [Smoking Torches](https://www.nexusmods.com/skyrim/mods/35819)
+   - [x] [Acquisitive Soul Gems](https://www.nexusmods.com/skyrim/mods/65975/)
    - [ ] Sounds of Skyrim ([The Wilds](http://www.nexusmods.com/skyrim/mods/10886/?), [The Dungeons](http://www.nexusmods.com/skyrim/mods/8601/?), [Civilization](http://www.nexusmods.com/skyrim/mods/20193/?))
-   - [ ] [Female Vampires Have Fangs](http://www.nexusmods.com/skyrim/mods/22522/?)
-   - [ ] [Multiple Lyncanthropy Regift](http://www.nexusmods.com/skyrim/mods/23421/?)
-   - [ ] [Realistic Crime Radius](http://www.nexusmods.com/skyrim/mods/8078/?)
-   - [ ] [Blacksmithforge Water Fix](http://www.nexusmods.com/skyrim/mods/18818/?)
-   - [ ] [Burn Freeze Shock Effects](http://www.nexusmods.com/skyrim/mods/14692/?)
-   - [ ] [Deadly Spell Impacts](http://www.nexusmods.com/skyrim/mods/2947/?)
-   - [ ] [Spells will Give Off Light](http://www.nexusmods.com/skyrim/mods/8479/?)
+   - [x] [Female Vampires Have Fangs](http://www.nexusmods.com/skyrim/mods/22522/?)
+   - [x] [Multiple Lyncanthropy Regift](http://www.nexusmods.com/skyrim/mods/23421/?)
+   - [x] [Realistic Crime Radius](http://www.nexusmods.com/skyrim/mods/8078/?)
+   - [x] [Blacksmithforge Water Fix](http://www.nexusmods.com/skyrim/mods/18818/?)
+   - [x] [Burn Freeze Shock Effects](http://www.nexusmods.com/skyrim/mods/14692/?)
+   - [x] [Deadly Spell Impacts](http://www.nexusmods.com/skyrim/mods/2947/?)
+   - [x] [Spells will Give Off Light](http://www.nexusmods.com/skyrim/mods/8479/?)
    - [ ] [Enhanced Blood Textures](http://www.nexusmods.com/skyrim/mods/60/?)
    - [ ] [Training Dummies Provide XP](http://www.nexusmods.com/skyrim/mods/26491/?)
    - [ ] [Run for your lives](http://www.nexusmods.com/skyrim/mods/23906/?)
@@ -100,14 +104,6 @@ Be aware that Skyrim vanilla (even with all the DLCs) if incompatible in many wa
    - [ ] [Climates of Tamriel](http://www.nexusmods.com/skyrim/mods/17802/?) (Base File, Dawnguard Patch, Dragonborn Patch, Sounds Overhauls)
    - [ ] [Realistic Lighting Overhaul](http://www.nexusmods.com/skyrim/mods/30450/?), excluding weather module
    - [ ] [RealVision ENB](http://www.nexusmods.com/skyrim/mods/30936/?), including skyrim.ini and skyrimprefs.ini file
-   - Other ENB to consider
-     - [Saraan Suum ENB](http://www.nexusmods.com/skyrim/mods/43765/?)
-     - [TV ENB](http://www.nexusmods.com/skyrim/mods/11930/?) = Adaptive to location.  Forests are greener and tundra is bluer.
-     - [Seasons of Skyrim](http://www.nexusmods.com/skyrim/mods/23812/?)
-     - [Project ENB](http://www.nexusmods.com/skyrim/mods/20781/?)
-     - [Poupori ENB](http://www.nexusmods.com/skyrim/mods/41470/?tab=2&navtag=http%3A%2F%2Fwww.nexusmods.com%2Fskyrim%2Fajax%2Fmodfiles%2F%3Fid%3D41470&pUp=1)
-     - [Somber Dreams ENB](http://www.nexusmods.com/skyrim/mods/54362/?)
-   - [ ] Disable Anti-Aliasing and Ambient Occlusion in the game settings menu and NVIDIA settings panel
 1. If the minimum FPS is still above 40, install Improved Textures
     - [ ] [Ruins Clutter Improved](http://www.nexusmods.com/skyrim/mods/14227/?)
     - [ ] [Sky Falls and Sky Mills](http://www.nexusmods.com/skyrim/mods/40564/?)
@@ -167,3 +163,11 @@ Be aware that Skyrim vanilla (even with all the DLCs) if incompatible in many wa
 - [ ] [Dreamborne](https://www.nexusmods.com/skyrim/mods/79826/)
 - [ ] [Legacy of Dragonborn](https://www.nexusmods.com/skyrim/mods/52248/?)
 - [ ] [Undeath](https://www.nexusmods.com/skyrim/mods/40607/?)
+
+#### Other ENB to Consider
+- [Saraan Suum ENB](http://www.nexusmods.com/skyrim/mods/43765/?)
+- [TV ENB](http://www.nexusmods.com/skyrim/mods/11930/?) = Adaptive to location.  Forests are greener and tundra is bluer.
+- [Seasons of Skyrim](http://www.nexusmods.com/skyrim/mods/23812/?)
+- [Project ENB](http://www.nexusmods.com/skyrim/mods/20781/?)
+- [Poupori ENB](http://www.nexusmods.com/skyrim/mods/41470/?tab=2&navtag=http%3A%2F%2Fwww.nexusmods.com%2Fskyrim%2Fajax%2Fmodfiles%2F%3Fid%3D41470&pUp=1)
+- [Somber Dreams ENB](http://www.nexusmods.com/skyrim/mods/54362/?)
