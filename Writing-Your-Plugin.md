@@ -3,7 +3,7 @@ SKSE is a reverse engineering of the Skyrim binary.  Bethesda doesn't make the s
 ```lua
 Function Kill(Actor akKiller = None) native
 ```
-Both that console call and that Papyrus function will call into the same function in Skryim's binary.  In this case, SKSE has not bothered to decode the binary function for `kill` because it's already available in Papyrus, and you're going to have to call your SKSE functions in a Papyrus script anyway.  Most of SKSE's efforts are focused on decoding functions that are not already available in Papyrus.  
+Both that console call and that Papyrus function will call into the same function in Skyrim's binary.  In this case, SKSE has not bothered to decode the binary function for `kill` because it's already available in Papyrus, and you're going to have to call your SKSE functions in a Papyrus script anyway.  Most of SKSE's efforts are focused on decoding functions that are not already available in Papyrus.  
 The reason for using SKSE is that it offers far greater performance and flexibility than Papyrus.  It can expose game functionality that isn't already available in Papyrus.  In SKSE, you have the full power of C++ behind you.  In Papyrus, you're limited to the extremely weak capabilities of whatever Bethesda has already given you in Papyrus.  
 
 #### Getting Familiar with SKSE
